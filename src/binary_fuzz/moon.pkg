@@ -1,0 +1,9 @@
+import {
+  "moonbitlang/core/debug",
+  "Atman-Angle/fuelguard-wasm-codec/binary",
+  "Atman-Angle/fuelguard-wasm-codec/lib",
+  "Atman-Angle/fuelguard-wasm-codec/validate",
+  "moonbitlang/core/buffer",
+  "moonbitlang/core/quickcheck",
+  "moonbitlang/core/quickcheck/splitmix",
+}

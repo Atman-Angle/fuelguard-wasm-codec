@@ -1,0 +1,2631 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "Atman-Angle/fuelguard-wasm-codec/validate"
+
+import {
+  "Atman-Angle/fuelguard-wasm-codec/lib",
+  "Atman-Angle/fuelguard-wasm-codec/representation",
+  "moonbitlang/core/debug",
+  "moonbitlang/core/quickcheck/splitmix",
+}
+
+// Values
+pub fn apply_validate_invalid_ast_strategy(ValidateInvalidAstStrategyId, @lib.Module) -> Result[ValidateInvalidAstMutation, String]
+
+pub fn build_validate_invalid_ast_minimal_repro(ValidateInvalidAstStrategyId) -> Result[@lib.Module, String]
+
+pub fn build_validate_invalid_ast_minimal_repro_by_stable_id(String) -> Result[@lib.Module, String]
+
+pub fn check_validate_valid_feature_floors(GenValidFeatureStats, Array[ValidateValidFeatureFloor]) -> Array[ValidateValidFeatureFloorFailure]
+
+pub fn controlled_proposal_features() -> Array[ProposalFeature]
+
+pub fn default_gen_valid_config() -> GenValidConfig
+
+pub fn descriptor_compatible(@lib.RefType, @lib.RefType, Env) -> Bool
+
+pub fn diff(@lib.RefType, @lib.RefType) -> Result[@lib.RefType, String]
+
+pub fn empty_env() -> Env
+
+pub fn gen_invalid_ast_generate(@splitmix.RandomState, GenInvalidAstParams) -> Result[GenInvalidAstGenerated, String]
+
+pub fn gen_invalid_ast_generate_from_seed(UInt64, GenInvalidAstParams) -> Result[GenInvalidAstGenerated, String]
+
+pub fn gen_invalid_ast_params_profile_name(GenInvalidAstParams) -> String
+
+pub fn gen_invalid_ast_seed_config(GenInvalidAstParams) -> GenValidConfig
+
+pub fn gen_invalid_ast_seed_module(@splitmix.RandomState, GenInvalidAstParams) -> Result[@lib.Module, String]
+
+pub fn gen_invalid_ast_strategy_seed_prerequisites(ValidateInvalidAstStrategyId) -> Array[ValidateInvalidAstSeedPrerequisite]
+
+pub fn gen_invalid_coverage_seed_generator_config() -> GenValidConfig
+
+pub fn gen_invalid_named_seed_profile_name(GenInvalidNamedSeedProfile) -> String
+
+pub fn gen_invalid_require_defined_func_gen_valid_config(GenValidConfig) -> GenValidConfig
+
+pub fn gen_invalid_require_memory_data_gen_valid_config(GenValidConfig) -> GenValidConfig
+
+pub fn gen_invalid_seed_mode_name(GenInvalidSeedMode) -> String
+
+pub fn gen_invalid_small_gen_valid_config(GenValidConfig) -> GenValidConfig
+
+pub fn gen_valid_case_seed(UInt64, Int32) -> UInt64
+
+pub fn gen_valid_code_folding_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_config_label(GenValidConfig) -> String
+
+pub fn gen_valid_const_expr_allowed_op_matrix() -> Array[GenValidConstExprAllowedOps]
+
+pub fn gen_valid_const_expr_observed_op_matrix(@lib.Module) -> Array[GenValidConstExprObservedOps]
+
+pub fn gen_valid_coverage_template_signature(@lib.Module) -> String
+
+pub fn gen_valid_dae_optimizing_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_dead_argument_elimination_profile_config(GenValidProfile) -> GenValidConfig
+
+pub fn gen_valid_derive_stream_seed(UInt64, GenValidRandomStreamLabel) -> UInt64
+
+pub fn gen_valid_directize_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_duplicate_import_elimination_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_engine_state_cross_instance_support_module(UInt64) -> @lib.Module
+
+pub fn gen_valid_engine_state_failure_family(GenValidProfile, UInt64) -> String
+
+pub fn gen_valid_engine_state_indirect_trap_family(UInt64) -> String
+
+pub fn gen_valid_engine_state_instantiation_failure_family(UInt64) -> String
+
+pub fn gen_valid_engine_state_invalid_module_family(UInt64) -> String
+
+pub fn gen_valid_engine_state_link_graph_support_modules(UInt64) -> Array[@lib.Module]
+
+pub fn gen_valid_engine_state_metamorphic_comparison_module(UInt64) -> @lib.Module
+
+pub fn gen_valid_engine_state_outcome(GenValidProfile) -> String
+
+pub fn gen_valid_engine_state_profile() -> GenValidProfile
+
+pub fn gen_valid_engine_state_static_instruction_count(@lib.Module) -> Int32
+
+pub fn gen_valid_engine_state_trap_commit_family(UInt64) -> String
+
+pub fn gen_valid_engine_state_trap_family(UInt64) -> String
+
+pub fn gen_valid_engine_tiering_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_feature_facts(@lib.Module, GenValidMode) -> GenValidFeatureFacts
+
+pub fn gen_valid_flatten_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_heap_store_optimization_profile_case_label(GenValidProfile) -> String?
+
+pub fn gen_valid_inlining_optimizing_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_memory_packing_profile_case_label(GenValidProfile) -> String?
+
+pub fn gen_valid_merge_blocks_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_merge_locals_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_merge_ssa_func_facts(GenValidSsaFuncFacts, GenValidSsaFuncFacts) -> GenValidSsaFuncFacts
+
+pub fn gen_valid_module(@splitmix.RandomState) -> @lib.Module
+
+pub fn gen_valid_module_from_seed(UInt64, GenValidConfig) -> Result[GenValidModuleGenerated, GenValidFailure]
+
+pub fn gen_valid_module_result(@splitmix.RandomState, GenValidConfig) -> Result[GenValidGenerated, GenValidFailure]
+
+pub fn gen_valid_module_result_from_seed(UInt64, GenValidConfig) -> Result[GenValidGenerated, GenValidFailure]
+
+pub fn gen_valid_module_with_config(@splitmix.RandomState, GenValidConfig) -> @lib.Module
+
+pub fn gen_valid_msf_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_numtype(GenValidContext) -> @lib.NumType
+
+pub fn gen_valid_oi_trigger_profile_case_for_seed(UInt64) -> Int32
+
+pub fn gen_valid_oi_trigger_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_profile_by_name(String) -> Result[GenValidProfile, String]
+
+pub fn gen_valid_profile_is_composite(GenValidProfile) -> Bool
+
+pub fn gen_valid_profile_leaf_for_case(GenValidProfile, UInt64, Int32) -> GenValidProfile
+
+pub fn gen_valid_profile_members(GenValidProfile) -> Array[GenValidProfileMember]
+
+pub fn gen_valid_profile_name(GenValidProfile) -> String
+
+pub fn gen_valid_profile_names() -> Array[String]
+
+pub fn gen_valid_profiles() -> Array[GenValidProfile]
+
+pub fn gen_valid_proposal_feature_enabled(GenValidFeatureToggles, GenValidProposalFeature) -> Bool
+
+pub fn gen_valid_proposal_feature_gate_matrix() -> Array[GenValidProposalFeatureGateRow]
+
+pub fn gen_valid_proposal_feature_label(GenValidProposalFeature) -> String
+
+pub fn gen_valid_proposal_features() -> Array[GenValidProposalFeature]
+
+pub fn gen_valid_random_stream_label_name(GenValidRandomStreamLabel) -> String
+
+pub fn gen_valid_random_stream_labels() -> Array[GenValidRandomStreamLabel]
+
+pub fn gen_valid_reorder_globals_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_rume_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_scan_func_ssa_facts(Int32, @lib.Locals, @lib.Expr) -> GenValidSsaFuncFacts
+
+pub fn gen_valid_ssa_full_profile_case_label(GenValidProfile) -> String?
+
+pub fn gen_valid_stream_random_state(UInt64, GenValidRandomStreamLabel) -> @splitmix.RandomState
+
+pub fn gen_valid_tfunc(GenValidContext, Array[@lib.ValType], Array[@lib.ValType]) -> @lib.Func
+
+pub fn gen_valid_tuple_optimization_trigger_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_undersampled_pass_profile_case_label(GenValidProfile, UInt64) -> String?
+
+pub fn gen_valid_valtype(GenValidContext) -> @lib.ValType
+
+pub fn gen_valid_valtype_with_extra_refs(GenValidContext, Array[@lib.ValType]) -> @lib.ValType
+
+pub fn make_state(Env, Array[@lib.ValType]) -> TcState
+
+pub fn make_state_owned(Env, Array[@lib.ValType]) -> TcState
+
+pub fn module_proposal_features(@lib.Module) -> Array[ProposalFeature]
+
+pub fn proposal_feature_by_name(String) -> ProposalFeature?
+
+pub fn proposal_feature_name(ProposalFeature) -> String
+
+pub fn run_validate_invalid_ast_fuzz(String, UInt64) -> Result[ValidateInvalidAstFuzzStats, String]
+
+pub fn run_validate_valid_fuzz(String, UInt64) -> Result[ValidateValidFuzzStats, String]
+
+pub fn tc_escape_none() -> TcEscape
+
+pub fn tc_escape_terminal() -> TcEscape
+
+pub fn tc_state_clone(TcState) -> TcState
+
+pub fn tc_state_finish_block(TcState, TcState, TcState, Array[@lib.ValType]) -> Result[TcState, String]
+
+pub fn tc_state_finish_if(TcState, TcState, TcState, TcState, Array[@lib.ValType]) -> Result[TcState, String]
+
+pub fn tc_state_finish_loop(TcState, TcState, TcState, Array[@lib.ValType]) -> Result[TcState, String]
+
+pub fn tc_state_finish_try_table(TcState, TcState, TcState, Array[@lib.ValType], Array[@lib.Catch]) -> Result[TcState, String]
+
+pub fn tc_state_fork_body(TcState, Env, Array[@lib.ValType]) -> TcState
+
+pub fn tc_state_merge_nonfallthrough_if_exits(TcEscape, TcEscape) -> TcEscape
+
+pub fn tc_state_new(Env, Array[@lib.ValType], Bool, TcEscape) -> TcState
+
+pub fn tc_state_normalize_untyped_block_exit(TcState, Array[@lib.ValType]) -> Result[(Bool, TcEscape), String]
+
+pub fn tc_state_normalize_untyped_if_branch_exit(TcState, Array[@lib.ValType]) -> Result[(Bool, TcEscape), String]
+
+pub fn tc_state_pop_expect(TcState, @lib.ValType) -> Result[TcState, String]
+
+pub fn tc_state_pop_types(TcState, Array[@lib.ValType]) -> Result[TcState, String]
+
+pub fn tc_state_push_types(TcState, Array[@lib.ValType]) -> TcState
+
+pub fn tc_state_typecheck_catch_clause(TcState, @lib.Catch) -> Result[Unit, String]
+
+pub fn tc_state_validate_end_stack(TcState, Array[@lib.ValType]) -> Result[Unit, String]
+
+pub fn tc_state_with_owned_stack(TcState, Array[@lib.ValType]) -> TcState
+
+pub fn tc_state_with_stack(TcState, Array[@lib.ValType]) -> TcState
+
+pub fn typecheck_expr_for_probe(@lib.Expr, TcState) -> Result[TcState, String]
+
+pub fn validate_codesec(@lib.CodeSec?, @lib.FuncSec?, Env) -> Result[Unit, String]
+
+pub fn validate_datacnt(@lib.DataCntSec?, @lib.DataSec?) -> Result[Unit, String]
+
+pub fn validate_datasec(@lib.DataSec?, Env) -> Result[Env, String]
+
+pub fn validate_defined_func_against_module(@lib.Module, @lib.FuncIdx, @lib.Func) -> Result[Unit, String]
+
+pub fn validate_defined_funcs_against_module(@lib.Module, Array[(@lib.FuncIdx, @lib.Func)]) -> Result[Array[(@lib.FuncIdx, String)], ValidationError]
+
+pub fn validate_elemsec(@lib.ElemSec?, Env) -> Result[Env, String]
+
+pub fn validate_exportsec(@lib.ExportSec?, Env) -> Result[Unit, String]
+
+pub fn validate_func_body_against_functype(Env, @lib.FuncType, @lib.Func) -> Result[Unit, String]
+
+pub fn validate_funcsec(@lib.FuncSec?, Env) -> Result[Env, String]
+
+pub fn validate_globalsec(@lib.GlobalSec?, Env) -> Result[Env, String]
+
+pub fn validate_importsec(@lib.ImportSec?, Env) -> Result[Env, String]
+
+pub fn validate_invalid_ast_attempt_seed_for_profile(UInt64, String, String) -> UInt64
+
+pub fn validate_invalid_ast_registry() -> Array[ValidateInvalidAstStrategySpec]
+
+pub fn validate_invalid_ast_run_config(String) -> Result[ValidateInvalidAstRunConfig, String]
+
+pub fn validate_invalid_ast_strategy_by_stable_id(String) -> ValidateInvalidAstStrategySpec?
+
+pub fn validate_invalid_ast_strategy_spec_by_id(ValidateInvalidAstStrategyId) -> ValidateInvalidAstStrategySpec?
+
+pub fn validate_memsec(@lib.MemSec?, Env) -> Result[Env, String]
+
+pub fn validate_module(@lib.Module, disabled_features? : Array[ProposalFeature]) -> Result[Unit, ValidationError]
+
+pub fn validate_module_name_section(@lib.Module) -> Result[Unit, String]
+
+pub fn validate_module_with_trace(@lib.Module, (String) -> Unit, trace_all_funcs? : Bool, disabled_features? : Array[ProposalFeature]) -> Result[Unit, ValidationError]
+
+pub fn validate_startsec(@lib.StartSec?, Env) -> Result[Unit, String]
+
+pub fn validate_tablesec(@lib.TableSec?, Env) -> Result[Env, String]
+
+pub fn validate_tagsec(@lib.TagSec?, Env) -> Result[Env, String]
+
+pub fn validate_typesec(@lib.TypeSec?, Env) -> Result[Env, String]
+
+pub fn validate_valid_feature_actual_count(GenValidFeatureStats, ValidateValidFeatureKey) -> Int32
+
+pub fn validate_valid_feature_actual_count_by_label(GenValidFeatureStats, String) -> Result[Int32, String]
+
+pub fn validate_valid_feature_floor(ValidateValidFeatureKey, Int32) -> ValidateValidFeatureFloor
+
+pub fn validate_valid_feature_floor_by_label(String, Int32) -> Result[ValidateValidFeatureFloor, String]
+
+pub fn validate_valid_feature_ledger(GenValidFeatureStats, Array[ValidateValidFeatureFloor]) -> Array[ValidateValidFeatureLedgerEntry]
+
+pub fn validate_valid_run_config(String) -> Result[ValidateValidRunConfig, String]
+
+pub fn validation_error_diagnostic(ValidationError) -> ValidationDiagnostic
+
+pub fn validation_error_func_idx(ValidationError) -> @lib.FuncIdx?
+
+pub fn validation_error_message(ValidationError) -> String
+
+pub fn validation_issue_family(ValidationIssue) -> ValidationIssueFamily
+
+pub fn validation_issue_message(ValidationIssue) -> String
+
+// Errors
+#derive(Eq, @debug.Debug)
+pub suberror ValidationError {
+  Validation(ValidationDiagnostic)
+}
+pub impl Show for ValidationError
+
+// Types and methods
+#derive(Hash, @debug.Debug)
+pub(all) struct Env {
+  global_types : Array[@lib.SubType]
+  rec_stack : Array[Array[@lib.SubType]]
+  funcs : Array[@lib.FuncType]
+  func_type_idxs : Array[@lib.TypeIdx?]
+  tables : Array[@lib.TableType]
+  mems : Array[@lib.MemType]
+  globals : Array[@lib.GlobalType]
+  elems : Array[@lib.Elem]
+  datas : Array[@lib.Data]
+  tags : Array[@lib.TagType]
+  locals : @lib.Locals
+  labels : LabelStack
+  return_type : Array[@lib.ValType]?
+  legacy_catch_depth : Int32
+  infer_exact_references : Bool
+}
+pub fn Env::append_rectype_types(Self, @lib.RecType) -> Self
+pub fn Env::descriptor_result_type(Self, @lib.TypeIdx, @lib.RefType?) -> Result[@lib.ValType, String]
+pub fn Env::expand_blocktype(Self, @lib.BlockType) -> Result[(Array[@lib.ValType], Array[@lib.ValType]), String]
+pub fn Env::get_catch_label_types(Self, @lib.LabelIdx) -> Array[@lib.ValType]?
+pub fn Env::get_elem(Self, @lib.ElemIdx) -> @lib.Elem?
+pub fn Env::get_functype_by_funcidx(Self, @lib.FuncIdx) -> @lib.FuncType?
+pub fn Env::get_functypeidx_by_funcidx(Self, @lib.FuncIdx) -> @lib.TypeIdx?
+pub fn Env::get_global_type(Self, @lib.GlobalIdx) -> @lib.GlobalType?
+pub fn Env::get_label(Self, @lib.LabelIdx) -> Array[@lib.ValType]?
+pub fn Env::get_label_types(Self, @lib.LabelIdx) -> Array[@lib.ValType]?
+pub fn Env::get_local_type(Self, @lib.LocalIdx) -> @lib.ValType?
+pub fn Env::get_memtype(Self, @lib.MemIdx) -> @lib.MemType?
+pub fn Env::get_table_type(Self, @lib.TableIdx) -> @lib.TableType?
+pub fn Env::get_tag(Self, @lib.TagIdx) -> @lib.TagType?
+pub fn Env::has_data(Self, @lib.DataIdx) -> Bool
+pub fn Env::has_func(Self, @lib.FuncIdx) -> Bool
+pub fn Env::legacy_rethrow_catch_ordinal(Self, UInt32) -> Int32?
+pub fn Env::new() -> Self
+pub fn Env::push_data(Self, @lib.Data) -> Self
+pub fn Env::push_elem(Self, @lib.Elem) -> Self
+pub fn Env::push_func(Self, @lib.FuncType) -> Self
+pub fn Env::push_func_with_typeidx(Self, @lib.FuncType, @lib.TypeIdx?) -> Self
+pub fn Env::push_global(Self, @lib.GlobalType) -> Self
+pub fn Env::push_mem(Self, @lib.MemType) -> Self
+pub fn Env::push_table(Self, @lib.TableType) -> Self
+pub fn Env::push_tag(Self, @lib.TagType) -> Self
+pub fn Env::resolve_array_field(Self, @lib.TypeIdx) -> Result[@lib.FieldType, String]
+pub fn Env::resolve_comptype(Self, @lib.TypeIdx) -> @lib.CompType?
+pub fn Env::resolve_cont_functype(Self, @lib.TypeIdx) -> @lib.FuncType?
+pub fn Env::resolve_descriptor_target_ref_type(Self, Bool, @lib.HeapType) -> Result[@lib.RefType, String]
+pub fn Env::resolve_functype(Self, @lib.TypeIdx) -> @lib.FuncType?
+pub fn Env::resolve_heaptype_subtype(Self, @lib.HeapType) -> @lib.SubType?
+pub fn Env::resolve_struct_descriptor_type(Self, @lib.TypeIdx) -> Result[@lib.TypeIdx?, String]
+pub fn Env::resolve_struct_fields(Self, @lib.TypeIdx) -> Result[Array[@lib.FieldType], String]
+pub fn Env::resolve_struct_subtype(Self, @lib.TypeIdx) -> Result[@lib.SubType, String]
+pub fn Env::resolve_subtype(Self, @lib.TypeIdx) -> @lib.SubType?
+pub fn Env::resolve_tag_functype(Self, @lib.TagIdx) -> @lib.FuncType?
+pub fn Env::resolve_typeidx_subtype(Self, @lib.TypeIdx) -> @lib.SubType?
+pub fn Env::with_datas(Self, Array[@lib.Data]) -> Self
+pub fn Env::with_elems(Self, Array[@lib.Elem]) -> Self
+pub fn Env::with_exact_reference_inference(Self, Bool) -> Self
+pub fn Env::with_funcs(Self, Array[@lib.FuncType]) -> Self
+pub fn Env::with_funcs_and_type_idxs(Self, Array[@lib.FuncType], Array[@lib.TypeIdx?]) -> Self
+pub fn Env::with_globals(Self, Array[@lib.GlobalType]) -> Self
+pub fn Env::with_label(Self, Array[@lib.ValType]) -> Self
+pub fn Env::with_labels(Self, Array[Array[@lib.ValType]]) -> Self
+pub fn Env::with_legacy_catch_depth(Self, Int32) -> Self
+pub fn Env::with_locals(Self, @lib.Locals) -> Self
+pub fn Env::with_mems(Self, Array[@lib.MemType]) -> Self
+pub fn Env::with_module(Self, @lib.Module) -> Self
+pub fn Env::with_rectype(Self, @lib.RecType) -> Self
+pub fn Env::with_return_type(Self, Array[@lib.ValType]?) -> Self
+pub fn Env::with_tables(Self, Array[@lib.TableType]) -> Self
+pub fn Env::with_tags(Self, Array[@lib.TagType]) -> Self
+pub fn Env::with_types(Self, Array[@lib.SubType]) -> Self
+pub impl Show for Env
+
+#derive(@debug.Debug)
+pub struct GenInvalidAstGenerated {
+  base_module : @lib.Module
+  mutation : ValidateInvalidAstMutation
+}
+
+#derive(Eq, @debug.Debug)
+pub struct GenInvalidAstParams {
+  strategy : ValidateInvalidAstStrategyId
+  seed_mode : GenInvalidSeedMode
+  seed_profile : GenInvalidNamedSeedProfile?
+  generator_config : GenValidConfig
+  require_strategy_prereqs : Bool
+}
+pub fn GenInvalidAstParams::coverage_forced_seed(ValidateInvalidAstStrategyId, generator_config? : GenValidConfig, require_strategy_prereqs? : Bool) -> Self
+pub fn GenInvalidAstParams::minimal_seed(ValidateInvalidAstStrategyId, generator_config? : GenValidConfig, require_strategy_prereqs? : Bool) -> Self
+pub fn GenInvalidAstParams::natural_seed(ValidateInvalidAstStrategyId, generator_config? : GenValidConfig, require_strategy_prereqs? : Bool) -> Self
+pub fn GenInvalidAstParams::new(ValidateInvalidAstStrategyId, seed_mode? : GenInvalidSeedMode, generator_config? : GenValidConfig, require_strategy_prereqs? : Bool) -> Self
+pub fn GenInvalidAstParams::repro_seed(ValidateInvalidAstStrategyId, generator_config? : GenValidConfig, require_strategy_prereqs? : Bool) -> Self
+pub fn GenInvalidAstParams::rich_seed(ValidateInvalidAstStrategyId, generator_config? : GenValidConfig, require_strategy_prereqs? : Bool) -> Self
+pub fn GenInvalidAstParams::small_coverage_forced_seed(ValidateInvalidAstStrategyId, generator_config? : GenValidConfig, require_strategy_prereqs? : Bool) -> Self
+pub fn GenInvalidAstParams::small_natural_seed(ValidateInvalidAstStrategyId, generator_config? : GenValidConfig, require_strategy_prereqs? : Bool) -> Self
+
+#derive(Eq, @debug.Debug)
+pub enum GenInvalidNamedSeedProfile {
+  NaturalSeedProfile
+  CoverageForcedSeedProfile
+  SmallNaturalSeedProfile
+  SmallCoverageForcedSeedProfile
+  ReproSeedProfile
+  MinimalSeedProfile
+  RichSeedProfile
+}
+
+#derive(Eq, @debug.Debug)
+pub enum GenInvalidSeedMode {
+  RandomValidSeed
+  MinimalValidSeed
+}
+
+#derive(Eq, @debug.Debug)
+pub enum GenValidBudgetStop {
+  InstructionCountBudgetExceeded
+  ExpressionDepthBudgetExceeded
+  ModuleByteSizeBudgetExceeded
+  RecGroupSizeBudgetExceeded
+  SectionCountBudgetExceeded
+  SegmentPayloadSizeBudgetExceeded
+}
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidConfig {
+  mode : GenValidMode
+  max_type_defs : Int32
+  max_imports : Int32
+  max_defined_funcs : Int32
+  max_tables : Int32
+  max_mems : Int32
+  max_globals : Int32
+  max_tags : Int32
+  max_elems : Int32
+  max_datas : Int32
+  max_params : Int32
+  max_results : Int32
+  max_locals : Int32
+  max_body_statements : Int32
+  max_body_depth : Int32
+  max_instruction_count_budget : Int32?
+  max_expression_depth_budget : Int32?
+  max_module_byte_size_budget : Int32?
+  max_rec_group_size_budget : Int32?
+  max_section_count_budget : Int32?
+  max_name_length : Int32
+  max_segment_payload_size : Int32
+  section_bias : GenValidSectionBias
+  features : GenValidFeatureToggles
+}
+pub fn GenValidConfig::binaryen_oracle_coverage_forced_default() -> Self
+pub fn GenValidConfig::coverage_forced_default() -> Self
+pub fn GenValidConfig::for_profile(GenValidProfile) -> Self
+pub fn GenValidConfig::natural_default() -> Self
+pub fn GenValidConfig::portable_coverage_forced_default() -> Self
+pub fn GenValidConfig::profile(String) -> Result[Self, String]
+pub fn GenValidConfig::wat_text_roundtrip_default() -> Self
+pub impl Show for GenValidConfig
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidConstExprAllowedOps {
+  context : GenValidConstExprUse
+  allowed_ops : Array[GenValidConstExprOpFamily]
+}
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidConstExprObservedOps {
+  context : GenValidConstExprUse
+  observed_ops : Array[GenValidConstExprOpFamily]
+}
+
+#derive(Eq, @debug.Debug)
+pub enum GenValidConstExprOpFamily {
+  NumericConstExprOp
+  RefNullConstExprOp
+  RefFuncConstExprOp
+  ImportedImmutableGlobalGetConstExprOp
+  I31RefConstExprOp
+  GcConstructorConstExprOp
+}
+
+#derive(Eq, @debug.Debug)
+pub enum GenValidConstExprUse {
+  GlobalInitializerConstExpr
+  DataOffsetConstExpr
+  ElementOffsetConstExpr
+  ElementPayloadConstExpr
+  TableInitializerConstExpr
+}
+
+type GenValidContext
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidExactOpcodeCounts {
+  i32_const : Int32
+  i64_const : Int32
+  f32_const : Int32
+  f64_const : Int32
+  i32_eqz : Int32
+  i64_eqz : Int32
+  i32_eq : Int32
+  i32_ne : Int32
+  i32_lt_s : Int32
+  i32_lt_u : Int32
+  i32_gt_s : Int32
+  i32_gt_u : Int32
+  i32_le_s : Int32
+  i32_le_u : Int32
+  i32_ge_s : Int32
+  i32_ge_u : Int32
+  i64_eq : Int32
+  i64_ne : Int32
+  i64_lt_s : Int32
+  i64_lt_u : Int32
+  i64_gt_s : Int32
+  i64_gt_u : Int32
+  i64_le_s : Int32
+  i64_le_u : Int32
+  i64_ge_s : Int32
+  i64_ge_u : Int32
+  f32_eq : Int32
+  f32_ne : Int32
+  f32_lt : Int32
+  f32_gt : Int32
+  f32_le : Int32
+  f32_ge : Int32
+  f64_eq : Int32
+  f64_ne : Int32
+  f64_lt : Int32
+  f64_gt : Int32
+  f64_le : Int32
+  f64_ge : Int32
+  i32_clz : Int32
+  i32_ctz : Int32
+  i32_popcnt : Int32
+  i32_add : Int32
+  i32_sub : Int32
+  i32_mul : Int32
+  i32_div_s : Int32
+  i32_div_u : Int32
+  i32_rem_s : Int32
+  i32_rem_u : Int32
+  i32_and : Int32
+  i32_or : Int32
+  i32_xor : Int32
+  i32_shl : Int32
+  i32_shr_s : Int32
+  i32_shr_u : Int32
+  i32_rotl : Int32
+  i32_rotr : Int32
+  i64_clz : Int32
+  i64_ctz : Int32
+  i64_popcnt : Int32
+  i64_add : Int32
+  i64_sub : Int32
+  i64_mul : Int32
+  i64_div_s : Int32
+  i64_div_u : Int32
+  i64_rem_s : Int32
+  i64_rem_u : Int32
+  i64_and : Int32
+  i64_or : Int32
+  i64_xor : Int32
+  i64_shl : Int32
+  i64_shr_s : Int32
+  i64_shr_u : Int32
+  i64_rotl : Int32
+  i64_rotr : Int32
+  f32_abs : Int32
+  f32_neg : Int32
+  f32_ceil : Int32
+  f32_floor : Int32
+  f32_trunc : Int32
+  f32_nearest : Int32
+  f32_sqrt : Int32
+  f32_add : Int32
+  f32_sub : Int32
+  f32_mul : Int32
+  f32_div : Int32
+  f32_min : Int32
+  f32_max : Int32
+  f32_copysign : Int32
+  f64_abs : Int32
+  f64_neg : Int32
+  f64_ceil : Int32
+  f64_floor : Int32
+  f64_trunc : Int32
+  f64_nearest : Int32
+  f64_sqrt : Int32
+  f64_add : Int32
+  f64_sub : Int32
+  f64_mul : Int32
+  f64_div : Int32
+  f64_min : Int32
+  f64_max : Int32
+  f64_copysign : Int32
+  i32_wrap_i64 : Int32
+  i32_trunc_f32s : Int32
+  i32_trunc_f32u : Int32
+  i32_trunc_f64s : Int32
+  i32_trunc_f64u : Int32
+  i64_extend_i32s : Int32
+  i64_extend_i32u : Int32
+  i64_trunc_f32s : Int32
+  i64_trunc_f32u : Int32
+  i64_trunc_f64s : Int32
+  i64_trunc_f64u : Int32
+  f32_convert_i32s : Int32
+  f32_convert_i32u : Int32
+  f32_convert_i64s : Int32
+  f32_convert_i64u : Int32
+  f32_demote_f64 : Int32
+  f64_convert_i32s : Int32
+  f64_convert_i32u : Int32
+  f64_convert_i64s : Int32
+  f64_convert_i64u : Int32
+  f64_promote_f32 : Int32
+  i32_extend8s : Int32
+  i32_extend16s : Int32
+  i64_extend8s : Int32
+  i64_extend16s : Int32
+  i64_extend32s : Int32
+  i32_trunc_sat_f32s : Int32
+  i32_trunc_sat_f32u : Int32
+  i32_trunc_sat_f64s : Int32
+  i32_trunc_sat_f64u : Int32
+  i64_trunc_sat_f32s : Int32
+  i64_trunc_sat_f32u : Int32
+  i64_trunc_sat_f64s : Int32
+  i64_trunc_sat_f64u : Int32
+  i32_reinterpret_f32 : Int32
+  i64_reinterpret_f64 : Int32
+  f32_reinterpret_i32 : Int32
+  f64_reinterpret_i64 : Int32
+  br_table : Int32
+  unreachable_opcode : Int32
+  local_tee : Int32
+  typed_select : Int32
+  return_call : Int32
+  return_call_indirect : Int32
+  return_call_ref : Int32
+  v128_const : Int32
+  i8x16_splat : Int32
+  i16x8_splat : Int32
+  i32x4_splat : Int32
+  i64x2_splat : Int32
+  f32x4_splat : Int32
+  f64x2_splat : Int32
+  i8x16_extract_lane_s : Int32
+  i8x16_extract_lane_u : Int32
+  i8x16_replace_lane : Int32
+  i16x8_extract_lane_s : Int32
+  i16x8_extract_lane_u : Int32
+  i16x8_replace_lane : Int32
+  i32x4_extract_lane : Int32
+  i32x4_replace_lane : Int32
+  i64x2_extract_lane : Int32
+  i64x2_replace_lane : Int32
+  f32x4_extract_lane : Int32
+  f32x4_replace_lane : Int32
+  f64x2_extract_lane : Int32
+  f64x2_replace_lane : Int32
+  v128_not : Int32
+  v128_and : Int32
+  v128_andnot : Int32
+  v128_or : Int32
+  v128_xor : Int32
+  v128_bitselect : Int32
+  v128_any_true : Int32
+  i8x16_eq : Int32
+  i8x16_ne : Int32
+  i8x16_lt_s : Int32
+  i8x16_lt_u : Int32
+  i8x16_gt_s : Int32
+  i8x16_gt_u : Int32
+  i8x16_le_s : Int32
+  i8x16_le_u : Int32
+  i8x16_ge_s : Int32
+  i8x16_ge_u : Int32
+  i16x8_eq : Int32
+  i16x8_ne : Int32
+  i16x8_lt_s : Int32
+  i16x8_lt_u : Int32
+  i16x8_gt_s : Int32
+  i16x8_gt_u : Int32
+  i16x8_le_s : Int32
+  i16x8_le_u : Int32
+  i16x8_ge_s : Int32
+  i16x8_ge_u : Int32
+  i32x4_eq : Int32
+  i32x4_ne : Int32
+  i32x4_lt_s : Int32
+  i32x4_lt_u : Int32
+  i32x4_gt_s : Int32
+  i32x4_gt_u : Int32
+  i32x4_le_s : Int32
+  i32x4_le_u : Int32
+  i32x4_ge_s : Int32
+  i32x4_ge_u : Int32
+  i64x2_eq : Int32
+  i64x2_ne : Int32
+  i64x2_lt_s : Int32
+  i64x2_gt_s : Int32
+  i64x2_le_s : Int32
+  f32x4_eq : Int32
+  f32x4_ne : Int32
+  f32x4_lt : Int32
+  f32x4_gt : Int32
+  f32x4_le : Int32
+  f32x4_ge : Int32
+  f64x2_eq : Int32
+  f64x2_ne : Int32
+  f64x2_lt : Int32
+  f64x2_gt : Int32
+  f64x2_le : Int32
+  f64x2_ge : Int32
+  i8x16_abs : Int32
+  i8x16_neg : Int32
+  i8x16_popcnt : Int32
+  i8x16_all_true : Int32
+  i8x16_bitmask : Int32
+  i16x8_abs : Int32
+  i16x8_neg : Int32
+  i16x8_q15mulr_sat_s : Int32
+  i16x8_all_true : Int32
+  i16x8_bitmask : Int32
+  i32x4_abs : Int32
+  i32x4_neg : Int32
+  i32x4_bitmask : Int32
+  i64x2_abs : Int32
+  i64x2_neg : Int32
+  i64x2_all_true : Int32
+  i8x16_add : Int32
+  i8x16_add_sat_s : Int32
+  i8x16_add_sat_u : Int32
+  i8x16_sub : Int32
+  i8x16_sub_sat_s : Int32
+  i16x8_mul : Int32
+  i8x16_shl : Int32
+  i8x16_shr_s : Int32
+  i8x16_shr_u : Int32
+  i16x8_shl : Int32
+  i16x8_shr_s : Int32
+  i16x8_shr_u : Int32
+  i32x4_shl : Int32
+  i32x4_shr_s : Int32
+  i32x4_shr_u : Int32
+  i64x2_shl : Int32
+  i64x2_shr_s : Int32
+  i64x2_shr_u : Int32
+  i64x2_ge_s : Int32
+  i32x4_all_true : Int32
+  i64x2_bitmask : Int32
+  i8x16_sub_sat_u : Int32
+  i8x16_min_s : Int32
+  i8x16_min_u : Int32
+  i8x16_max_s : Int32
+  i8x16_max_u : Int32
+  i8x16_avgr_u : Int32
+  i16x8_add : Int32
+  i16x8_add_sat_s : Int32
+  i16x8_add_sat_u : Int32
+  i16x8_sub : Int32
+  i16x8_sub_sat_s : Int32
+  i16x8_sub_sat_u : Int32
+  i16x8_min_s : Int32
+  i16x8_min_u : Int32
+  i16x8_max_s : Int32
+  i16x8_max_u : Int32
+  i16x8_avgr_u : Int32
+  i32x4_add : Int32
+  i32x4_sub : Int32
+  i32x4_mul : Int32
+  i32x4_min_s : Int32
+  i32x4_min_u : Int32
+  i32x4_max_s : Int32
+  i32x4_max_u : Int32
+  i64x2_add : Int32
+  i64x2_sub : Int32
+  i64x2_mul : Int32
+  f32x4_add : Int32
+  f32x4_abs : Int32
+  f32x4_neg : Int32
+  f32x4_sqrt : Int32
+  f32x4_sub : Int32
+  f32x4_mul : Int32
+  f32x4_div : Int32
+  f32x4_min : Int32
+  f32x4_max : Int32
+  f32x4_pmin : Int32
+  f32x4_pmax : Int32
+  f64x2_add : Int32
+  f64x2_abs : Int32
+  f64x2_neg : Int32
+  f64x2_sqrt : Int32
+  f64x2_sub : Int32
+  f64x2_mul : Int32
+  f64x2_div : Int32
+  f64x2_min : Int32
+  f64x2_max : Int32
+  f64x2_pmin : Int32
+  f64x2_pmax : Int32
+  f32x4_ceil : Int32
+  f32x4_floor : Int32
+  f32x4_trunc : Int32
+  f32x4_nearest : Int32
+  f64x2_ceil : Int32
+  f64x2_floor : Int32
+  f64x2_trunc : Int32
+  f64x2_nearest : Int32
+  v128_load8x8_s : Int32
+  v128_load8x8_u : Int32
+  v128_load16x4_s : Int32
+  v128_load16x4_u : Int32
+  v128_load32x2_s : Int32
+  v128_load32x2_u : Int32
+  v128_load8_splat : Int32
+  v128_load16_splat : Int32
+  v128_load32_splat : Int32
+  v128_load64_splat : Int32
+  v128_load8_lane : Int32
+  v128_load16_lane : Int32
+  v128_load32_lane : Int32
+  v128_load64_lane : Int32
+  v128_store8_lane : Int32
+  v128_store16_lane : Int32
+  v128_store32_lane : Int32
+  v128_store64_lane : Int32
+  v128_load32_zero : Int32
+  v128_load64_zero : Int32
+  i8x16_narrow_i16x8_u : Int32
+  i16x8_narrow_i32x4_s : Int32
+  i16x8_narrow_i32x4_u : Int32
+  i16x8_extadd_pairwise_i8x16_s : Int32
+  i16x8_extadd_pairwise_i8x16_u : Int32
+  i32x4_extadd_pairwise_i16x8_s : Int32
+  i32x4_extadd_pairwise_i16x8_u : Int32
+  i16x8_extend_low_i8x16_s : Int32
+  i16x8_extend_high_i8x16_s : Int32
+  i16x8_extend_low_i8x16_u : Int32
+  i16x8_extend_high_i8x16_u : Int32
+  i32x4_extend_low_i16x8_s : Int32
+  i32x4_extend_high_i16x8_s : Int32
+  i32x4_extend_low_i16x8_u : Int32
+  i32x4_extend_high_i16x8_u : Int32
+  i64x2_extend_low_i32x4_s : Int32
+  i64x2_extend_high_i32x4_s : Int32
+  i64x2_extend_low_i32x4_u : Int32
+  i64x2_extend_high_i32x4_u : Int32
+  i16x8_extmul_low_i8x16_s : Int32
+  i16x8_extmul_high_i8x16_s : Int32
+  i16x8_extmul_low_i8x16_u : Int32
+  i16x8_extmul_high_i8x16_u : Int32
+  i32x4_extmul_low_i16x8_s : Int32
+  i32x4_extmul_high_i16x8_s : Int32
+  i32x4_extmul_low_i16x8_u : Int32
+  i32x4_extmul_high_i16x8_u : Int32
+  i64x2_extmul_low_i32x4_s : Int32
+  i64x2_extmul_high_i32x4_s : Int32
+  i64x2_extmul_low_i32x4_u : Int32
+  i64x2_extmul_high_i32x4_u : Int32
+  f64x2_promote_low_f32x4 : Int32
+  v128_load : Int32
+  v128_store : Int32
+  i8x16_shuffle : Int32
+  i8x16_swizzle : Int32
+  i8x16_narrow_i16x8_s : Int32
+  i32x4_dot_i16x8_s : Int32
+  f32x4_demote_f64x2_zero : Int32
+  i32x4_trunc_sat_f32x4_s : Int32
+  i32x4_trunc_sat_f32x4_u : Int32
+  f32x4_convert_i32x4_s : Int32
+  f32x4_convert_i32x4_u : Int32
+  i32x4_trunc_sat_f64x2_s_zero : Int32
+  i32x4_trunc_sat_f64x2_u_zero : Int32
+  f64x2_convert_low_i32x4_s : Int32
+  f64x2_convert_low_i32x4_u : Int32
+  i8x16_relaxed_swizzle : Int32
+  i32x4_relaxed_trunc_f32x4_s : Int32
+  i32x4_relaxed_trunc_f32x4_u : Int32
+  i32x4_relaxed_trunc_zero_f64x2_s : Int32
+  i32x4_relaxed_trunc_zero_f64x2_u : Int32
+  f32x4_relaxed_madd : Int32
+  f32x4_relaxed_nmadd : Int32
+  f64x2_relaxed_madd : Int32
+  f64x2_relaxed_nmadd : Int32
+  i8x16_relaxed_laneselect : Int32
+  i16x8_relaxed_laneselect : Int32
+  i32x4_relaxed_laneselect : Int32
+  i64x2_relaxed_laneselect : Int32
+  f32x4_relaxed_min : Int32
+  f32x4_relaxed_max : Int32
+  f64x2_relaxed_min : Int32
+  f64x2_relaxed_max : Int32
+  i16x8_relaxed_q15mulr_s : Int32
+  i16x8_relaxed_dot_i8x16_i7x16_s : Int32
+  i32x4_relaxed_dot_i8x16_i7x16_add_s : Int32
+}
+pub fn GenValidExactOpcodeCounts::add(Self, Self) -> Self
+pub fn GenValidExactOpcodeCounts::empty() -> Self
+pub impl Show for GenValidExactOpcodeCounts
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidFailure {
+  last_candidate : @lib.Module
+  config : GenValidConfig
+  config_label : String
+  attempts : Int32
+  validation_error_message : String
+  budget_stop : GenValidBudgetStop?
+}
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidFeatureFacts {
+  mode : GenValidMode
+  has_imports : Bool
+  has_func_exports : Bool
+  has_table_exports : Bool
+  has_mem_exports : Bool
+  has_global_exports : Bool
+  has_tag_exports : Bool
+  has_start : Bool
+  lacks_start : Bool
+  has_tables : Bool
+  has_mems : Bool
+  has_globals : Bool
+  has_tags : Bool
+  has_elems : Bool
+  has_datas : Bool
+  has_data_count : Bool
+  uses_ref_types : Bool
+  uses_v128 : Bool
+  has_call : Bool
+  has_call_indirect : Bool
+  has_branch_heavy_control : Bool
+  has_payload_control_flow : Bool
+  has_multivalue_control_flow : Bool
+  has_numeric_full_ops : Bool
+  has_br_table : Bool
+  has_standalone_unreachable : Bool
+  has_local_tee : Bool
+  has_typed_select : Bool
+  has_tail_calls : Bool
+  has_grouped_local_decls : Bool
+  has_mixed_local_decl_types : Bool
+  has_high_local_indices : Bool
+  has_unused_locals : Bool
+  has_write_only_locals : Bool
+  has_zero_local_funcs : Bool
+  has_multi_param_result_arities : Bool
+  has_empty_body_funcs : Bool
+  has_unreachable_result_bodies : Bool
+  has_local_name_entries : Bool
+  has_scalar_memory_widths : Bool
+  has_nonzero_memarg : Bool
+  has_memory_limit_variants : Bool
+  has_table_limit_variants : Bool
+  has_const_expr_variants : Bool
+  has_basic_ref_instructions : Bool
+  has_i31_extern_conversions : Bool
+  has_simd_phase1 : Bool
+  has_simd_phase2 : Bool
+  has_simd_phase3 : Bool
+  has_descriptors : Bool
+  has_continuations : Bool
+  has_waitqueues : Bool
+  has_atomics : Bool
+  has_array_memory : Bool
+  has_gc_constructors : Bool
+  has_gc_accessors : Bool
+  has_string_ops : Bool
+  has_exception_try_table_matrix : Bool
+  has_subtyping_topology : Bool
+  has_rich_gc_field_plans : Bool
+  has_import_export_topology : Bool
+  has_element_segment_range : Bool
+  has_data_segment_range : Bool
+  has_name_custom_sections : Bool
+  has_gc_exception_combo : Bool
+  has_gc_tail_call_combo : Bool
+  has_shared_memory_atomics : Bool
+  has_imports_start_exports : Bool
+  has_semantic_effects : Bool
+  has_import_event_channel : Bool
+  has_trap_frontier : Bool
+  has_resource_observation : Bool
+  has_poisoned_dead_code : Bool
+  has_ssa_straight_line_local_chain : Bool
+  has_ssa_already_ssa_local : Bool
+  has_ssa_multi_def_same_local : Bool
+  has_ssa_param_entry_read : Bool
+  has_ssa_local_tee_def_use : Bool
+  has_ssa_tee_freshen_candidate : Bool
+  has_ssa_tee_merge_feeding_candidate : Bool
+  has_ssa_tee_child_expression : Bool
+  has_ssa_param_write : Bool
+  has_ssa_dead_local_set : Bool
+  has_ssa_dead_local_tee : Bool
+  has_ssa_if_join_phi_candidate : Bool
+  has_ssa_loop_backedge_phi_candidate : Bool
+  has_ssa_br_table_phi_candidate : Bool
+  has_ssa_parallel_copy_candidate : Bool
+  has_ssa_parallel_copy_cycle_candidate : Bool
+  has_ssa_default_local_merge : Bool
+  has_ssa_one_arm_default_merge : Bool
+  has_ssa_one_arm_param_merge : Bool
+  has_ssa_both_arm_local_merge : Bool
+  has_ssa_loop_carried_local_merge : Bool
+  has_ssa_mixed_fresh_canonical_writes : Bool
+  has_ssa_unreachable_local_carrier : Bool
+  has_ssa_dropped_increment_guard_shape : Bool
+  has_ssa_dropped_increment_reversed_boundary : Bool
+  has_ssa_exceptional_fail_closed_shape : Bool
+  has_ssa_typed_loop_param_fail_closed_shape : Bool
+  has_ssa_nested_cfg_fail_closed_shape : Bool
+  has_ssa_nested_result_if_supported_shape : Bool
+  has_ssa_nested_result_if_condition_write : Bool
+  has_ssa_nested_result_if_condition_value_block : Bool
+  has_ssa_nested_result_if_arm_value_block : Bool
+  has_ssa_nested_result_if_mixed_arm_value_block : Bool
+  has_ssa_nested_result_if_scalar_result : Bool
+  has_ssa_structured_early_return_local : Bool
+  has_ssa_block_branch_merge_copy : Bool
+  has_ssa_block_br_if_merge_copy : Bool
+  has_ssa_structured_param_merge : Bool
+  has_ssa_branch_local_not_read_later : Bool
+  has_ssa_default_local_read_after_branchy_control : Bool
+  has_ssa_dropped_unreachable_debris_before_hard_unreachable : Bool
+  has_ssa_canonical_body_local_next_read : Bool
+  has_ssa_immediate_block_exit_canonical_set_br : Bool
+  has_ssa_enclosing_label_copy_before_exit : Bool
+  has_ssa_branch_block_alias_copy : Bool
+  has_ssa_nested_enclosing_label_copy : Bool
+  has_ssa_parallel_branch_carrier_copy : Bool
+  has_ssa_tee_branch_carrier_copy : Bool
+  has_ssa_void_br_table_canonical_copies : Bool
+  has_ssa_branch_operand_local_boundary : Bool
+  has_ssa_nested_loop_target_boundary : Bool
+  has_ssa_large_structured_local_mix : Bool
+  exact_opcode_counts : GenValidExactOpcodeCounts
+}
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidFeatureStats {
+  mode : GenValidMode
+  modules : Int32
+  imports : Int32
+  func_exports : Int32
+  table_exports : Int32
+  mem_exports : Int32
+  global_exports : Int32
+  tag_exports : Int32
+  starts : Int32
+  lacks_start : Int32
+  tables : Int32
+  mems : Int32
+  globals : Int32
+  tags : Int32
+  elems : Int32
+  datas : Int32
+  data_count : Int32
+  ref_types : Int32
+  v128 : Int32
+  calls : Int32
+  call_indirect : Int32
+  branch_heavy_control : Int32
+  payload_control_flow : Int32
+  multivalue_control_flow : Int32
+  numeric_full_ops : Int32
+  br_table : Int32
+  standalone_unreachable : Int32
+  local_tee : Int32
+  typed_select : Int32
+  tail_calls : Int32
+  high_local_indices : Int32
+  unused_locals : Int32
+  write_only_locals : Int32
+  zero_local_funcs : Int32
+  multi_param_result_arities : Int32
+  empty_body_funcs : Int32
+  unreachable_result_bodies : Int32
+  local_name_entries : Int32
+  scalar_memory_widths : Int32
+  nonzero_memarg : Int32
+  memory_limit_variants : Int32
+  table_limit_variants : Int32
+  const_expr_variants : Int32
+  basic_ref_instructions : Int32
+  i31_extern_conversions : Int32
+  simd_phase1 : Int32
+  simd_phase2 : Int32
+  simd_phase3 : Int32
+  descriptors : Int32
+  continuations : Int32
+  waitqueues : Int32
+  atomics : Int32
+  array_memory : Int32
+  gc_constructors : Int32
+  gc_accessors : Int32
+  string_ops : Int32
+  exception_try_table_matrix : Int32
+  subtyping_topology : Int32
+  rich_gc_field_plans : Int32
+  import_export_topology : Int32
+  element_segment_range : Int32
+  data_segment_range : Int32
+  name_custom_sections : Int32
+  gc_exception_combo : Int32
+  gc_tail_call_combo : Int32
+  shared_memory_atomics : Int32
+  imports_start_exports : Int32
+  semantic_effects : Int32
+  import_event_channel : Int32
+  trap_frontier : Int32
+  resource_observation : Int32
+  poisoned_dead_code : Int32
+  ssa_straight_line_local_chain : Int32
+  ssa_already_ssa_local : Int32
+  ssa_multi_def_same_local : Int32
+  ssa_param_entry_read : Int32
+  ssa_local_tee_def_use : Int32
+  ssa_tee_freshen_candidate : Int32
+  ssa_tee_merge_feeding_candidate : Int32
+  ssa_tee_child_expression : Int32
+  ssa_param_write : Int32
+  ssa_dead_local_set : Int32
+  ssa_dead_local_tee : Int32
+  ssa_if_join_phi_candidate : Int32
+  ssa_loop_backedge_phi_candidate : Int32
+  ssa_br_table_phi_candidate : Int32
+  ssa_parallel_copy_candidate : Int32
+  ssa_parallel_copy_cycle_candidate : Int32
+  ssa_default_local_merge : Int32
+  ssa_one_arm_default_merge : Int32
+  ssa_one_arm_param_merge : Int32
+  ssa_both_arm_local_merge : Int32
+  ssa_loop_carried_local_merge : Int32
+  ssa_mixed_fresh_canonical_writes : Int32
+  ssa_unreachable_local_carrier : Int32
+  ssa_dropped_increment_guard_shape : Int32
+  ssa_dropped_increment_reversed_boundary : Int32
+  ssa_exceptional_fail_closed_shape : Int32
+  ssa_typed_loop_param_fail_closed_shape : Int32
+  ssa_nested_cfg_fail_closed_shape : Int32
+  ssa_nested_result_if_supported_shape : Int32
+  ssa_nested_result_if_condition_write : Int32
+  ssa_nested_result_if_condition_value_block : Int32
+  ssa_nested_result_if_arm_value_block : Int32
+  ssa_nested_result_if_mixed_arm_value_block : Int32
+  ssa_nested_result_if_scalar_result : Int32
+  ssa_structured_early_return_local : Int32
+  ssa_block_branch_merge_copy : Int32
+  ssa_block_br_if_merge_copy : Int32
+  ssa_structured_param_merge : Int32
+  ssa_branch_local_not_read_later : Int32
+  ssa_default_local_read_after_branchy_control : Int32
+  ssa_dropped_unreachable_debris_before_hard_unreachable : Int32
+  ssa_canonical_body_local_next_read : Int32
+  ssa_immediate_block_exit_canonical_set_br : Int32
+  ssa_enclosing_label_copy_before_exit : Int32
+  ssa_branch_block_alias_copy : Int32
+  ssa_nested_enclosing_label_copy : Int32
+  ssa_parallel_branch_carrier_copy : Int32
+  ssa_tee_branch_carrier_copy : Int32
+  ssa_void_br_table_canonical_copies : Int32
+  ssa_branch_operand_local_boundary : Int32
+  ssa_nested_loop_target_boundary : Int32
+  ssa_large_structured_local_mix : Int32
+  exact_opcode_counts : GenValidExactOpcodeCounts
+}
+pub fn GenValidFeatureStats::empty(GenValidMode) -> Self
+pub fn GenValidFeatureStats::record(Self, GenValidFeatureFacts) -> Self
+pub impl Show for GenValidFeatureStats
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidFeatureToggles {
+  allow_imports : Bool
+  allow_tables : Bool
+  allow_mems : Bool
+  allow_globals : Bool
+  allow_tags : Bool
+  allow_start : Bool
+  allow_elems : Bool
+  allow_datas : Bool
+  allow_ref_types : Bool
+  allow_v128 : Bool
+  allow_relaxed_simd : Bool
+  allow_calls : Bool
+  allow_call_indirect : Bool
+  allow_tail_calls : Bool
+  allow_branch_heavy_control : Bool
+  allow_memory_limit_variants : Bool
+  allow_table_limit_variants : Bool
+  allow_const_expr_variants : Bool
+  allow_shared_memories : Bool
+  allow_memory64 : Bool
+  allow_atomics : Bool
+  allow_subtyping_topology : Bool
+  allow_name_custom_sections : Bool
+  allow_typed_body_generator : Bool
+  allow_ssa_nomerge_body_generator : Bool
+  allow_heap_store_optimization_body_generator : Bool
+  allow_heap2local_body_generator : Bool
+}
+pub fn GenValidFeatureToggles::coverage_forced_default() -> Self
+pub fn GenValidFeatureToggles::natural_default() -> Self
+pub impl Show for GenValidFeatureToggles
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidGenerated {
+  wasm_module : @lib.Module
+  config : GenValidConfig
+  config_label : String
+  attempts : Int32
+  facts : GenValidFeatureFacts
+}
+
+#derive(Eq, @debug.Debug)
+pub enum GenValidMode {
+  Natural
+  CoverageForced
+}
+pub impl Show for GenValidMode
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidModuleGenerated {
+  wasm_module : @lib.Module
+  config : GenValidConfig
+  config_label : String
+  attempts : Int32
+}
+
+#derive(Eq, @debug.Debug)
+pub enum GenValidProfile {
+  NaturalSmallProfile
+  NaturalWideProfile
+  NaturalDeepProfile
+  CoverageForcedPortableProfile
+  CoverageForcedAllFeaturesProfile
+  BinaryenOraclePortableProfile
+  BinaryenOracleRelaxedSimdProfile
+  MutationSeedSmallProfile
+  MutationSeedRichProfile
+  PassFuzzStressProfile
+  ValidatorStressProfile
+  PassCleanupProfile
+  OnceReductionTailCallsProfile
+  VacuumProfile
+  VacuumCoreProfile
+  VacuumTerminalUnreachableProfile
+  VacuumStructuralWrappersProfile
+  VacuumDroppedParentEffectsProfile
+  VacuumConstantResultIfProfile
+  VacuumCallPrefixContinuationProfile
+  VacuumLocalsetPrefixPreserveProfile
+  VacuumHazardBoundaryProfile
+  VacuumUnreadTeeProfile
+  RseAllProfile
+  RseCoreSameValueProfile
+  RseLocalCopySelfSetProfile
+  RseCfgMergeProfile
+  RseLoopFlowProfile
+  RseRefinedGetProfile
+  RseRefinementWrappersProfile
+  RseAggregateRefinalizeProfile
+  RseExceptionBoundariesProfile
+  RseHazardBoundaryProfile
+  RseVacuumTailProfile
+  PassDaeProfile
+  DaeAllProfile
+  ConstraintAllProfile
+  ConstraintIntegerProfile
+  ConstraintJoinsProfile
+  ConstraintLoopsProfile
+  ConstraintTeesProfile
+  ConstraintWraparoundProfile
+  ConstraintI64Profile
+  ConstraintLogicalProfile
+  ConstraintReferencesProfile
+  ConstraintUnreachableProfile
+  ConstraintRelationsProfile
+  ConstraintEffectsProfile
+  ConstraintFloatBoundaryProfile
+  Binaryen132ArrayMemoryProfile
+  Binaryen132WaitqueueProfile
+  Binaryen132CompactImportsProfile
+  Binaryen132AtomicOrdersProfile
+  Binaryen132DescriptorBranchesProfile
+  Dae2AllProfile
+  Dae2ForwardedResultsProfile
+  Dae2CyclesProfile
+  Dae2ControlFlowProfile
+  Dae2EffectfulArgumentsProfile
+  Dae2TupleResultsProfile
+  Dae2TailCallsProfile
+  Dae2IndirectProfile
+  Dae2OpenWorldProfile
+  Dae2ReferenceTypesProfile
+  Dae2LocalsProfile
+  Dae2ContinuationsProfile
+  Dae2ExceptionsProfile
+  Dae2CallRefProfile
+  Dae2IntrinsicsProfile
+  DaeUnusedParamsProfile
+  DaeEffectfulArgsProfile
+  DaeConstantArgsProfile
+  DaeUnusedReturnsProfile
+  DaeArgTypeRefinementProfile
+  DaeReturnTypeRefinementProfile
+  DaeUnseenCallBoundaryProfile
+  DaeTailCallBoundaryProfile
+  DaeLocalizationProfile
+  DaeConvergenceProfile
+  DaeOptimizingProfile
+  DaeOptimizingCoreProfile
+  DaeOptimizingManyTouchedProfile
+  DaeOptimizingMediumModuleProfile
+  DaeOptimizingLargeLocalsProfile
+  DaeOptimizingTouchedCallerProfile
+  DaeOptimizingForwardedSuffixProfile
+  DaeOptimizingResultControlProfile
+  DaeOptimizingStructuredLocalsProfile
+  DaeOptimizingReturnCleanupProfile
+  DaeOptimizingImmutableFieldProfile
+  DaeOptimizingComputedEffectsProfile
+  DaeOptimizingTableEffectsProfile
+  DaeOptimizingGcComputedProfile
+  DaeOptimizingTailBoundaryProfile
+  DaeOptimizingTypeReuseProfile
+  PassInliningProfile
+  InliningOptimizingDirectWrapperProfile
+  InliningOptimizingParamSpillProfile
+  InliningOptimizingReturnCallProfile
+  InliningOptimizingCleanupPayoffProfile
+  InliningOptimizingAllProfile
+  SgoInitializerFoldingProfile
+  SgoSameInitDeadSetProfile
+  SgoReadOnlyToWriteProfile
+  SgoStartupPropagationProfile
+  SgoRuntimePropagationProfile
+  SgoNestedCleanupProfile
+  SgoAllProfile
+  PggDirectGlobalProfile
+  PggCompoundGlobalProfile
+  PggGcCompoundProfile
+  PggDataOffsetProfile
+  PggElemOffsetProfile
+  PggAllProfile
+  PassMemoryProfile
+  PassGcRefProfile
+  PassControlProfile
+  NoImportsProfile
+  ImportsHeavyProfile
+  GcHeavyProfile
+  SimdHeavyProfile
+  RelaxedSimdProfile
+  MemoryHeavyProfile
+  ControlHeavyProfile
+  TopologyHeavyProfile
+  PathologicalValidProfile
+  EngineStateScalarControlProfile
+  EngineStateCallsProfile
+  EngineStateMemoryProfile
+  EngineStateTableProfile
+  EngineStateSimdProfile
+  EngineStateImportsProfile
+  EngineStateInitializationProfile
+  EngineStateTrapProfile
+  EngineStateMixedProfile
+  EngineStateTopologyProfile
+  EngineStateEffectsProfile
+  EngineStateResourcesProfile
+  EngineStateBoundariesProfile
+  EngineStateOptimizerShapesProfile
+  EngineStateEquivalentFamiliesProfile
+  EngineStatePassiveSegmentsProfile
+  EngineStateInstantiationBoundariesProfile
+  EngineStateMultiResourceProfile
+  EngineStateStackPressureProfile
+  EngineStateMemoryAliasingProfile
+  EngineStateIndirectTrapsProfile
+  EngineStateTrapPlacementProfile
+  EngineStateCrossInstanceProfile
+  EngineStateResourceExhaustionProfile
+  EngineStateDecoderTopologyProfile
+  EngineStateTailCallsProfile
+  EngineStateTypedFunctionReferencesProfile
+  EngineStateMemory64Profile
+  EngineStateExceptionsProfile
+  EngineStateGcProfile
+  EngineStateLinkGraphProfile
+  EngineStateGcGraphProfile
+  EngineStateInitializationGraphProfile
+  EngineStateExceptionUnwindProfile
+  EngineStateTypeCallMatrixProfile
+  EngineStateLebIndexBoundariesProfile
+  EngineStateTableReferenceMatrixProfile
+  EngineStateMemory64MultiMemoryProfile
+  EngineStateTrapCommitMatrixProfile
+  EngineStateMetamorphicTwinsProfile
+  EngineStateCompilerBoundariesProfile
+  EngineStateNanProfile
+  EngineStateInvalidModuleProfile
+  EngineStateRecursiveMultivalueProfile
+  EngineStateSubtypeCastGraphProfile
+  EngineStateAllProfile
+  EngineCompileShapesProfile
+  EngineProposalMatrixProfile
+  EngineStateCoreProfile
+  EngineTieringLoopProfile
+  EngineTieringLargeFunctionProfile
+  EngineTieringCallChainProfile
+  EngineTieringCallFanoutProfile
+  EngineTieringIndirectProfile
+  EngineTieringLocalsStackProfile
+  EngineTieringMemoryProfile
+  EngineTieringGcProfile
+  EngineTieringStressProfile
+  SemanticEffectsProfile
+  SemanticImportEventsProfile
+  SemanticTrapFrontierProfile
+  SemanticResourcesProfile
+  SemanticOptimizerAllProfile
+  GsiDescCastPositiveProfile
+  GsiDescCastZeroBoundaryProfile
+  GsiDescCastMultiBoundaryProfile
+  GsiDescCastStrictSubtypeProfile
+  GsiDescCastUnreachableBoundaryProfile
+  GsiDescCastAllProfile
+  PrecomputeScalarProfile
+  PrecomputeScalarValueProfile
+  PrecomputeGcValueProfile
+  PrecomputeEffectfulValueProfile
+  PrecomputeControlProfile
+  PrecomputeGlobalProfile
+  PrecomputeDropCleanupProfile
+  PrecomputeEffectBoundaryProfile
+  PrecomputeGcAtomicBoundaryProfile
+  PrecomputeDirectPrefixWatchProfile
+  PrecomputePropagateLocalFactsProfile
+  PrecomputeAllProfile
+  PickLoadSignsSignedExtendProfile
+  PickLoadSignsSignedShiftProfile
+  PickLoadSignsUnsignedMaskProfile
+  PickLoadSignsUnsignedShiftProfile
+  PickLoadSignsUnknownUseBoundaryProfile
+  PickLoadSignsMixedWidthBoundaryProfile
+  PickLoadSignsWidthMismatchBoundaryProfile
+  PickLoadSignsTeeBoundaryProfile
+  PickLoadSignsNoMemoryBoundaryProfile
+  PickLoadSignsImportedMemoryProfile
+  PickLoadSignsI64WatchProfile
+  PickLoadSignsAllProfile
+  CodePushingIfArmProfile
+  CodePushingAfterIfProfile
+  CodePushingDroppedIfProfile
+  CodePushingBrIfProfile
+  CodePushingBrOnNullProfile
+  CodePushingBrOnNonNullProfile
+  CodePushingBrOnNonNullPrefixProfile
+  CodePushingBrOnCastProfile
+  CodePushingBrOnCastFailProfile
+  CodePushingBrIfValueProfile
+  CodePushingMultiSetProfile
+  CodePushingMultiSetDroppedIfProfile
+  CodePushingMultiSetBrIfProfile
+  CodePushingMultiSetLocalCopyProfile
+  CodePushingMultiSetNopWindowProfile
+  CodePushingLoopBrIfProfile
+  CodePushingMultiSetDropWindowProfile
+  CodePushingMultiSetLocalGetWindowProfile
+  CodePushingMultiSetGlobalGetWindowProfile
+  CodePushingZeroReadProfile
+  CodePushingAllProfile
+  MergeBlocksStructuralProfile
+  MergeBlocksExpressionProfile
+  MergeBlocksEffectProfile
+  MergeBlocksEhAtomicProfile
+  MergeBlocksAllProfile
+  CodeFoldingIfArmsProfile
+  CodeFoldingBlockExitsProfile
+  CodeFoldingReturnsProfile
+  CodeFoldingTailCallsProfile
+  CodeFoldingMovementProfile
+  CodeFoldingEhProfile
+  CodeFoldingAllProfile
+  TupleOptimizationSpillProfile
+  TupleOptimizationCopyChainProfile
+  TupleOptimizationTeeProfile
+  TupleOptimizationAliasCapturesProfile
+  TupleOptimizationAllProfile
+  DeadCodeEliminationNonControlProfile
+  DeadCodeEliminationBlockSuffixProfile
+  DeadCodeEliminationIfBothArmsProfile
+  DeadCodeEliminationIfConditionProfile
+  DeadCodeEliminationLoopBodyProfile
+  DeadCodeEliminationTryTableProfile
+  DeadCodeEliminationTryTableCatchRefProfile
+  DeadCodeEliminationBranchPayloadForwarderProfile
+  DeadCodeEliminationPrefixBranchPayloadProfile
+  DeadCodeEliminationSplitLocalSetWrapperProfile
+  DeadCodeEliminationStructuredPrefixProfile
+  DeadCodeEliminationEffectfulStructuredPrefixProfile
+  DeadCodeEliminationAllProfile
+  HsoTeeProfile
+  HsoChainProfile
+  HsoDefaultProfile
+  HsoSideEffectsProfile
+  HsoDescriptorProfile
+  HsoControlFlowProfile
+  HsoSwapProfile
+  HsoSharedOrderingProfile
+  HsoBoundariesProfile
+  HeapStoreOptimizationProfile
+  MemoryPackingActiveRangesProfile
+  MemoryPackingActiveTrapsProfile
+  MemoryPackingDefinedOverlapProfile
+  MemoryPackingPassiveSplitsProfile
+  MemoryPackingSegmentOpsProfile
+  MemoryPackingMemory64Profile
+  MemoryPackingBoundariesProfile
+  MemoryPackingImportedOverlapProfile
+  MemoryPackingAllProfile
+  Heap2LocalStructProfile
+  Heap2LocalArrayProfile
+  Heap2LocalRefProfile
+  Heap2LocalOwnerUpdatesProfile
+  Heap2LocalAllProfile
+  LocalSubtypingStraightLineProfile
+  LocalSubtypingStructuredProfile
+  LocalSubtypingUnreachableTailProfile
+  LocalSubtypingLubsProfile
+  LocalSubtypingIterationProfile
+  LocalSubtypingNullBottomProfile
+  LocalSubtypingControlRefinalizeProfile
+  LocalSubtypingAllProfile
+  CoalesceLocalsStraightLineProfile
+  CoalesceLocalsStructuredProfile
+  CoalesceLocalsLoopCopyThroughProfile
+  CoalesceLocalsEntryValuesProfile
+  CoalesceLocalsCopyPreferenceProfile
+  CoalesceLocalsTeeCopiesProfile
+  CoalesceLocalsInterBlockProfile
+  CoalesceLocalsUnreachableProfile
+  CoalesceLocalsLegacyEhProfile
+  CoalesceLocalsLargeUnusedProfile
+  CoalesceLocalsExactTypesProfile
+  CoalesceLocalsAllProfile
+  MergeLocalsForwardProfile
+  MergeLocalsForwardMultipleProfile
+  MergeLocalsPartialInfluenceProfile
+  MergeLocalsReverseProfile
+  MergeLocalsReverseBoundaryProfile
+  MergeLocalsControlProfile
+  MergeLocalsTeeProfile
+  MergeLocalsMergeBoundaryProfile
+  MergeLocalsTypeBoundaryProfile
+  MergeLocalsRollbackProfile
+  MergeLocalsReverseRollbackProfile
+  MergeLocalsNestedCopiesProfile
+  MergeLocalsTrivialConfusionProfile
+  MergeLocalsUnreachableProfile
+  MergeLocalsLegacyEhProfile
+  MergeLocalsAllProfile
+  RemoveUnusedBrsControlProfile
+  RemoveUnusedBrsSwitchProfile
+  RemoveUnusedBrsGcProfile
+  RemoveUnusedBrsCleanupProfile
+  RemoveUnusedBrsConstantBrIfProfile
+  RemoveUnusedBrsSingleTargetBrTableProfile
+  RemoveUnusedBrsMultiFunctionProfile
+  RemoveUnusedBrsResultRefinalizeProfile
+  RemoveUnusedBrsMultivalueDropProfile
+  RemoveUnusedBrsWrapperCleanupProfile
+  RemoveUnusedBrsSelectifyProfile
+  RemoveUnusedBrsTailFlowProfile
+  RemoveUnusedBrsOneArmIfProfile
+  RemoveUnusedBrsLoopProfile
+  RemoveUnusedBrsSinkBlocksProfile
+  RemoveUnusedBrsEhProfile
+  RemoveUnusedBrsJumpThreadProfile
+  RemoveUnusedBrsTablifyProfile
+  RemoveUnusedBrsOptimizeSetIfProfile
+  RemoveUnusedBrsRestructureIfProfile
+  RemoveUnusedBrsAdjacentBranchProfile
+  RemoveUnusedBrsWinBoundaryProfile
+  RemoveUnusedBrsAllProfile
+  DuplicateImportEliminationFunctionsProfile
+  DuplicateImportEliminationIdentityProfile
+  DuplicateImportEliminationModuleCodeProfile
+  DuplicateImportEliminationLegacyEhProfile
+  DuplicateImportEliminationNonfunctionProfile
+  DuplicateImportEliminationAllProfile
+  LocalCseTriggerProfile
+  DuplicateFunctionEliminationTriggerProfile
+  MergeSimilarFunctionsLiteralsProfile
+  MergeSimilarFunctionsRepeatedDiffProfile
+  MergeSimilarFunctionsExactDuplicatesProfile
+  MergeSimilarFunctionsDuplicateTypesProfile
+  MergeSimilarFunctionsLocalsProfile
+  MergeSimilarFunctionsNestedProfile
+  MergeSimilarFunctionsCallTargetsProfile
+  MergeSimilarFunctionsTailCallsProfile
+  MergeSimilarFunctionsRecordCopyProfile
+  MergeSimilarFunctionsAllProfile
+  SsaNomergeCoverageProfile
+  SsaNomergeSmokeProfile
+  SsaNomergeParityProfile
+  SsaNomergeStressProfile
+  SsaNomergeAllProfile
+  SsaFreshSetProfile
+  SsaFreshTeeProfile
+  SsaParamEntryProfile
+  SsaDefaultNumericProfile
+  SsaDefaultRefProfile
+  SsaUnreachableProfile
+  SsaMergeExplicitProfile
+  SsaMergeParamEntryProfile
+  SsaMergeDefaultEntryProfile
+  SsaMergeSharedSetsProfile
+  SsaLoopProfile
+  SsaBranchProfile
+  SsaTypedControlProfile
+  SsaNestedValueProfile
+  SsaEhProfile
+  SsaAllProfile
+  SimplifyLocalsLocalTrafficProfile
+  SimplifyLocalsStructureResultProfile
+  SimplifyLocalsFlatParentProfile
+  SimplifyLocalsEffectOrderProfile
+  SimplifyLocalsStressProfile
+  SimplifyLocalsFamilyCoverageProfile
+  SimplifyLocalsAllProfile
+  SimplifyLocalsNoteeAllProfile
+  SimplifyLocalsNoteeNostructureAllProfile
+  SimplifyLocalsNonestingAllProfile
+  SimplifyLocalsNostructureStraightLineProfile
+  SimplifyLocalsNostructureTeeControlProfile
+  SimplifyLocalsNostructureEffectOrderProfile
+  SimplifyLocalsNostructureAllProfile
+  ReorderLocalsHotSortProfile
+  ReorderLocalsPermutationOnlyProfile
+  ReorderLocalsFirstUseTiesProfile
+  ReorderLocalsMixedTypesProfile
+  ReorderLocalsReferenceTypesProfile
+  ReorderLocalsUnusedTrimProfile
+  ReorderLocalsStructuredProfile
+  ReorderLocalsLegacyEhProfile
+  ReorderLocalsMultiFunctionProfile
+  ReorderLocalsNameRepairProfile
+  ReorderLocalsAllProfile
+  OptimizeCastsLaterReuseProfile
+  OptimizeCastsEarlyMotionProfile
+  OptimizeCastsBarriersProfile
+  OptimizeCastsBestCastProfile
+  OptimizeCastsRefAsProfile
+  OptimizeCastsStaticFoldsProfile
+  OptimizeCastsNeighborhoodProfile
+  OptimizeCastsAllProfile
+  PassOiDefaultScalarProfile
+  PassOiLocalFactsProfile
+  PassOiBooleanSelectProfile
+  PassOiMemoryBulkProfile
+  PassOiCallRefProfile
+  PassOiRefGcProfile
+  PassOiGcAggregateProfile
+  PassOiDescriptorGcProfile
+  PassOiTupleProfile
+  PassOiAllProfile
+  FlattenFunctionResultsProfile
+  FlattenOperandsProfile
+  FlattenBlocksProfile
+  FlattenIfsProfile
+  FlattenLoopsProfile
+  FlattenTeeProfile
+  FlattenBrProfile
+  FlattenBrIfProfile
+  FlattenBrTableProfile
+  FlattenUnreachableProfile
+  FlattenMultivalueProfile
+  FlattenLegacyEhProfile
+  FlattenAllProfile
+  DirectizeConstantProfile
+  DirectizeSelectProfile
+  DirectizeTableFactsProfile
+  DirectizeTailCallProfile
+  DirectizeGcProfile
+  DirectizeTable64Profile
+  DirectizeLegacyEhProfile
+  DirectizeBoundaryProfile
+  DirectizeAllProfile
+  RandomAllProfilesProfile
+  CampaignMemory64MultiMemoryProfile
+  CampaignEhControlProfile
+  CampaignGcRefSubtypesProfile
+  CampaignSimdNumericProfile
+  CampaignCallTopologyProfile
+  CampaignSegmentStateProfile
+  RumeDeadGraphProfile
+  RumeTableTrapProfile
+  RumeLegacyEhProfile
+  RumeSpecialImportsProfile
+  RumeCallableReferencesProfile
+  RumeContinuationsDescriptorsProfile
+  RumeIndexRemapStressProfile
+  RumeAllProfile
+  ReorderGlobalsHotTrafficProfile
+  ReorderGlobalsDependencySearchProfile
+  ReorderGlobalsImportedProfile
+  ReorderGlobalsModuleCodeProfile
+  ReorderGlobalsLegacyEhProfile
+  ReorderGlobalsMetadataRemapProfile
+  ReorderGlobalsThresholdProfile
+  ReorderGlobalsAllProfile
+  GlobalRefiningPrivateWritesProfile
+  GlobalRefiningExportBoundariesProfile
+  GlobalRefiningImportAliasesProfile
+  GlobalRefiningSubtypeJoinsProfile
+  GlobalRefiningAllProfile
+}
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidProfileMember {
+  profile : GenValidProfile
+  weight : Int32
+}
+pub fn GenValidProfileMember::new(GenValidProfile, Int32) -> Self
+
+#derive(Eq, @debug.Debug)
+pub enum GenValidProposalFeature {
+  GcFeature
+  FunctionReferencesFeature
+  TailCallsFeature
+  ExceptionsFeature
+  SimdFeature
+  RelaxedSimdFeature
+  AtomicsFeature
+  BulkMemoryFeature
+  MultiMemoryFeature
+  Memory64Feature
+  ExtendedConstFeature
+  ReferenceTypesFeature
+}
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidProposalFeatureGateRow {
+  feature : GenValidProposalFeature
+  enabled_toggles : GenValidFeatureToggles
+  disabled_toggles : Array[GenValidFeatureToggles]
+}
+
+#derive(Eq, @debug.Debug)
+pub enum GenValidRandomStreamLabel {
+  ModuleTopologyStream
+  TypeStream
+  FuncStream
+  BodyStream
+  MemoryStream
+  TableStream
+  DataStream
+  ElemStream
+  GlobalStream
+  TagStream
+  StartStream
+  InvalidStrategyChoiceStream
+  InvalidMutationChoiceStream
+  TextMutationChoiceStream
+  HarnessShufflingStream
+}
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidSectionBias {
+  imports_percent : Int32
+  tables_percent : Int32
+  mems_percent : Int32
+  globals_percent : Int32
+  tags_percent : Int32
+  start_percent : Int32
+  elems_percent : Int32
+  datas_percent : Int32
+}
+pub fn GenValidSectionBias::coverage_forced_default() -> Self
+pub fn GenValidSectionBias::natural_default() -> Self
+pub impl Show for GenValidSectionBias
+
+#derive(Eq, @debug.Debug)
+pub struct GenValidSsaFuncFacts {
+  has_ssa_straight_line_local_chain : Bool
+  has_ssa_already_ssa_local : Bool
+  has_ssa_multi_def_same_local : Bool
+  has_ssa_param_entry_read : Bool
+  has_ssa_local_tee_def_use : Bool
+  has_ssa_tee_freshen_candidate : Bool
+  has_ssa_tee_merge_feeding_candidate : Bool
+  has_ssa_tee_child_expression : Bool
+  has_ssa_param_write : Bool
+  has_ssa_dead_local_set : Bool
+  has_ssa_dead_local_tee : Bool
+  has_ssa_if_join_phi_candidate : Bool
+  has_ssa_loop_backedge_phi_candidate : Bool
+  has_ssa_br_table_phi_candidate : Bool
+  has_ssa_parallel_copy_candidate : Bool
+  has_ssa_parallel_copy_cycle_candidate : Bool
+  has_ssa_default_local_merge : Bool
+  has_ssa_one_arm_default_merge : Bool
+  has_ssa_one_arm_param_merge : Bool
+  has_ssa_both_arm_local_merge : Bool
+  has_ssa_loop_carried_local_merge : Bool
+  has_ssa_mixed_fresh_canonical_writes : Bool
+  has_ssa_unreachable_local_carrier : Bool
+  has_ssa_dropped_increment_guard_shape : Bool
+  has_ssa_dropped_increment_reversed_boundary : Bool
+  has_ssa_exceptional_fail_closed_shape : Bool
+  has_ssa_typed_loop_param_fail_closed_shape : Bool
+  has_ssa_nested_cfg_fail_closed_shape : Bool
+  has_ssa_nested_result_if_supported_shape : Bool
+  has_ssa_nested_result_if_condition_write : Bool
+  has_ssa_nested_result_if_condition_value_block : Bool
+  has_ssa_nested_result_if_arm_value_block : Bool
+  has_ssa_nested_result_if_mixed_arm_value_block : Bool
+  has_ssa_nested_result_if_scalar_result : Bool
+  has_ssa_structured_early_return_local : Bool
+  has_ssa_block_branch_merge_copy : Bool
+  has_ssa_block_br_if_merge_copy : Bool
+  has_ssa_structured_param_merge : Bool
+  has_ssa_branch_local_not_read_later : Bool
+  has_ssa_default_local_read_after_branchy_control : Bool
+  has_ssa_dropped_unreachable_debris_before_hard_unreachable : Bool
+  has_ssa_canonical_body_local_next_read : Bool
+  has_ssa_immediate_block_exit_canonical_set_br : Bool
+  has_ssa_enclosing_label_copy_before_exit : Bool
+  has_ssa_branch_block_alias_copy : Bool
+  has_ssa_nested_enclosing_label_copy : Bool
+  has_ssa_parallel_branch_carrier_copy : Bool
+  has_ssa_tee_branch_carrier_copy : Bool
+  has_ssa_void_br_table_canonical_copies : Bool
+  has_ssa_branch_operand_local_boundary : Bool
+  has_ssa_nested_loop_target_boundary : Bool
+  has_ssa_large_structured_local_mix : Bool
+}
+pub fn GenValidSsaFuncFacts::empty() -> Self
+
+#derive(Hash, @debug.Debug)
+pub(all) struct LabelStack {
+  values : Array[Array[@lib.ValType]]
+  parents : Array[Int32]
+  mut head : Int32
+  mut len : Int32
+  mut legacy_catches : LegacyCatchScope?
+}
+pub fn LabelStack::copy(Self) -> Self
+pub fn LabelStack::from_labels(Array[Array[@lib.ValType]]) -> Self
+pub fn LabelStack::get(Self, Int32) -> Array[@lib.ValType]?
+pub fn LabelStack::length(Self) -> Int32
+pub fn LabelStack::new() -> Self
+pub fn LabelStack::push(Self, Array[@lib.ValType]) -> Unit
+pub impl Show for LabelStack
+
+#derive(Hash, @debug.Debug)
+pub enum LegacyCatchScope {
+  CatchLabel(Int32, LegacyCatchScope?)
+}
+
+#derive(Eq, @debug.Debug)
+pub enum ProposalFeature {
+  AcquireReleaseAtomics
+  RelaxedAtomics
+  SharedEverything
+  Multibyte
+  RelaxedSimd
+  StackSwitching
+}
+
+#derive(Eq, @debug.Debug)
+pub enum TcEscape {
+  NoTcEscape
+  BranchTcEscape(Int32)
+  TerminalTcEscape
+}
+pub impl Show for TcEscape
+
+pub struct TcState {
+  env : Env
+  stack : Array[@lib.ValType]
+  reachable : Bool
+  polymorphic : Bool
+  escape : TcEscape
+  reachable_escape_depths : Array[Int32]
+  initialized_locals : Array[Bool]
+}
+pub impl Show for TcState
+
+#derive(Eq, @debug.Debug)
+pub struct ValidateInvalidAstFuzzStats {
+  profile : String
+  seed : UInt64
+  attempts : Int32
+  generator_config : GenValidConfig
+  required_strategies : Array[ValidateInvalidAstStrategyId]
+  seed_profiles : Array[GenInvalidNamedSeedProfile]
+  seed_profile_attempts : Array[Int32]
+  strategy_stats : Array[ValidateInvalidAstStrategyStats]
+}
+
+#derive(@debug.Debug)
+pub struct ValidateInvalidAstMutation {
+  strategy : ValidateInvalidAstStrategyId
+  applicable : Bool
+  expected_family : ValidationIssueFamily
+  mutated_module : @lib.Module
+}
+
+#derive(Eq, @debug.Debug)
+pub struct ValidateInvalidAstRunConfig {
+  profile : String
+  attempts : Int32
+  generator_config : GenValidConfig
+  required_strategies : Array[ValidateInvalidAstStrategyId]
+  seed_profiles : Array[GenInvalidNamedSeedProfile]
+}
+
+#derive(Eq, @debug.Debug)
+pub enum ValidateInvalidAstSeedPrerequisite {
+  RequiresDefinedFunc
+  RequiresMemoryData
+}
+
+#derive(Eq, @debug.Debug)
+pub enum ValidateInvalidAstStrategyId {
+  DuplicateExportName
+  InvalidStartSignature
+  InvalidImportedStartFuncParam
+  InvalidImportedStartFuncResult
+  InvalidImportedStartFuncParamResult
+  InvalidImportedStartFuncMultiParam
+  InvalidImportedStartFuncF32Param
+  InvalidImportedStartFuncExternrefParam
+  InvalidImportedStartFuncFuncrefParam
+  MissingDataCount
+  UndeclaredRefFunc
+  InvalidFunctionBodyLocalIndex
+  InvalidFunctionBodyGlobalIndex
+  InvalidFunctionBodyTableIndex
+  InvalidFunctionBodyMemoryIndex
+  InvalidFunctionBodyCallIndex
+  InvalidFunctionBodyBrLabelIndex
+  InvalidFunctionBodyBrPayloadMismatch
+  InvalidFunctionBodyCallPayloadMismatch
+  InvalidFunctionBodyBrIfPayloadMismatch
+  InvalidFunctionBodyBrTablePayloadMismatch
+  InvalidFunctionBodyBrTableMultiValuePayloadArityMismatch
+  InvalidFunctionBodyBrOnNullPayloadMismatch
+  InvalidFunctionBodyIfConditionType
+  InvalidFunctionBodyIfBranchResultType
+  InvalidFunctionBodySelectConditionType
+  InvalidFunctionBodySelectOperandType
+  InvalidFunctionBodyThrowPayloadMismatch
+  InvalidFunctionBodyTryTableCatchPayloadMismatch
+  InvalidFunctionBodyTryTableCatchRefPayloadMismatch
+  InvalidFunctionBodyThrowPayloadArityMismatch
+  InvalidFunctionBodyThrowTagIndex
+  InvalidFunctionBodyMemoryAddressType
+  InvalidFunctionBodyMemory64AddressType
+  InvalidFunctionBodyMemoryStoreAddressType
+  InvalidFunctionBodyMemory64StoreAddressType
+  InvalidFunctionBodyMemoryStoreValueType
+  InvalidFunctionBodyMemory64StoreValueType
+  InvalidFunctionBodyMemoryLoadAlignment
+  InvalidFunctionBodyMemoryStoreAlignment
+  InvalidFunctionBodyMemoryLoadOffsetRange
+  InvalidFunctionBodyMemoryStoreOffsetRange
+  InvalidFunctionBodyMemoryLoadIndex
+  InvalidFunctionBodyMemoryStoreIndex
+  InvalidFunctionBodyMemoryCopyDestIndex
+  InvalidFunctionBodyMemoryCopySourceIndex
+  InvalidFunctionBodyMemorySizeIndex
+  InvalidFunctionBodyMemoryGrowIndex
+  InvalidFunctionBodyMemoryGrowDeltaType
+  InvalidFunctionBodyMemoryFillValueType
+  InvalidFunctionBodyMemoryFillDestType
+  InvalidFunctionBodyMemoryFillLengthType
+  InvalidFunctionBodyMemoryCopyLengthType
+  InvalidFunctionBodyMemoryCopySourceType
+  InvalidFunctionBodyMemoryCopyDestType
+  InvalidFunctionBodyMemory64CopyLengthType
+  InvalidFunctionBodyMemory64CopySourceType
+  InvalidFunctionBodyMemory64CopyDestType
+  InvalidFunctionBodyMemory64InitDestType
+  InvalidFunctionBodyMemoryInitLengthType
+  InvalidFunctionBodyMemoryInitSourceType
+  InvalidFunctionBodyMemoryInitDestType
+  InvalidFunctionBodyMemoryInitDataIndex
+  InvalidFunctionBodyLocalSetValueType
+  InvalidFunctionBodyLocalTeeValueType
+  InvalidFunctionBodyReturnValueType
+  InvalidFunctionBodyTableGetIndexType
+  InvalidFunctionBodyTableGrowValueType
+  InvalidFunctionBodyTableGrowDeltaType
+  InvalidFunctionBodyTableFillValueType
+  InvalidFunctionBodyTableFillDestType
+  InvalidFunctionBodyTableFillLengthType
+  InvalidFunctionBodyTableCopyLengthType
+  InvalidFunctionBodyTableCopySourceType
+  InvalidFunctionBodyTableCopyDestType
+  InvalidFunctionBodyTableCopyDestIndex
+  InvalidFunctionBodyTableCopySourceIndex
+  InvalidFunctionBodyTableInitLengthType
+  InvalidFunctionBodyTableInitSourceType
+  InvalidFunctionBodyTableInitDestType
+  InvalidFunctionBodyTableInitElemIndex
+  InvalidFunctionBodyTableInitTableIndex
+  InvalidFunctionBodyDataDropIndex
+  InvalidFunctionBodyElemDropIndex
+  InvalidFunctionBodyTableSizeIndex
+  InvalidFunctionBodyTableSetIndexType
+  InvalidFunctionBodyCallIndirectIndexType
+  InvalidFunctionBodyCallIndirectTableElementType
+  InvalidFunctionBodyReturnCallIndirectIndexType
+  InvalidFunctionBodyReturnCallIndirectTableElementType
+  InvalidFunctionBodyReturnCallRefType
+  InvalidFunctionBodyCallRefType
+  InvalidFunctionBodyRefCastInputType
+  InvalidFunctionBodyRefTestInputType
+  InvalidFunctionBodyRefTestDescInputType
+  InvalidFunctionBodyRefCastDescEqInputType
+  InvalidFunctionBodyRefGetDescInputType
+  InvalidFunctionBodyRefEqInputType
+  InvalidFunctionBodyArrayLenInputType
+  InvalidFunctionBodyArrayGetInputType
+  InvalidFunctionBodyArraySetInputType
+  InvalidFunctionBodyArraySetValueType
+  InvalidFunctionBodyArrayFillInputType
+  InvalidFunctionBodyArrayFillValueType
+  InvalidFunctionBodyArrayFillLengthType
+  InvalidFunctionBodyArrayCopyInputType
+  InvalidFunctionBodyArrayCopySourceInputType
+  InvalidFunctionBodyArrayCopyLengthType
+  InvalidFunctionBodyArrayInitDataInputType
+  InvalidFunctionBodyArrayInitDataDestType
+  InvalidFunctionBodyArrayInitDataSourceType
+  InvalidFunctionBodyArrayInitDataLengthType
+  InvalidFunctionBodyArrayInitElemInputType
+  InvalidFunctionBodyArrayInitElemDestType
+  InvalidFunctionBodyArrayInitElemSourceType
+  InvalidFunctionBodyArrayInitElemLengthType
+  InvalidFunctionBodyArrayNewValueType
+  InvalidFunctionBodyArrayNewLengthType
+  InvalidFunctionBodyArrayNewDefaultLengthType
+  InvalidFunctionBodyArrayNewFixedValueType
+  InvalidFunctionBodyArrayNewDataSourceType
+  InvalidFunctionBodyArrayNewDataLengthType
+  InvalidFunctionBodyArrayNewElemSourceType
+  InvalidFunctionBodyArrayNewElemLengthType
+  InvalidFunctionBodyStructNewValueType
+  InvalidFunctionBodyStructNewDefaultFieldType
+  InvalidFunctionBodyStructGetInputType
+  InvalidFunctionBodyStructSetInputType
+  InvalidFunctionBodyStructSetValueType
+  InvalidFunctionBodyStructGetFieldIndex
+  InvalidFunctionBodyStructSetFieldIndex
+  InvalidFunctionBodyStructSetImmutableField
+  InvalidFunctionBodyStructGetSignedFieldType
+  InvalidFunctionBodyStructGetPackedFieldPlainAccessor
+  InvalidFunctionBodyAtomicNotifyCountType
+  InvalidFunctionBodyAtomicWaitTimeoutType
+  InvalidFunctionBodyAtomicRmwValueType
+  InvalidFunctionBodyAtomicCmpxchgReplacementType
+  InvalidFunctionBodyAtomicLoadAddressType
+  InvalidFunctionBodyAtomicLoadNonSharedMemory
+  InvalidFunctionBodyAtomicLoadAlignment
+  InvalidFunctionBodyAtomicStoreAddressType
+  InvalidFunctionBodyAtomicStoreValueType
+  InvalidFunctionBodyAtomicLoadIndex
+  InvalidFunctionBodyAtomicStoreIndex
+  InvalidFunctionBodyAtomicNotifyIndex
+  InvalidFunctionBodyAtomicWaitIndex
+  InvalidFunctionBodyAtomicRmwIndex
+  InvalidFunctionBodyAtomicCmpxchgIndex
+  InvalidFunctionBodySimdExtractLaneIndex
+  InvalidFunctionBodySimdReplaceLaneIndex
+  InvalidFunctionBodySimdLoadLaneIndex
+  InvalidFunctionBodySimdStoreLaneIndex
+  InvalidFunctionBodySimdSplatInputType
+  InvalidFunctionBodySimdSwizzleInputType
+  InvalidFunctionBodySimdBitselectMaskType
+  InvalidFunctionBodySimdBitselectLeftType
+  InvalidFunctionBodySimdBitselectRightType
+  InvalidFunctionBodySimdExtractInputType
+  InvalidFunctionBodySimdReplaceVectorType
+  InvalidFunctionBodySimdReplaceValueType
+  InvalidFunctionBodySimdLoadAddressType
+  InvalidFunctionBodySimdStoreAddressType
+  InvalidFunctionBodySimdStoreValueType
+  InvalidFunctionBodySimdLoadExtendAddressType
+  InvalidFunctionBodySimdLoadSplatAddressType
+  InvalidFunctionBodySimdLoadZeroAddressType
+  InvalidFunctionBodySimdUnaryInputType
+  InvalidFunctionBodySimdBinaryLeftType
+  InvalidFunctionBodySimdBinaryRightType
+  InvalidFunctionBodyRelaxedSimdSwizzleLeftType
+  InvalidFunctionBodyRelaxedSimdLaneselectMaskType
+  InvalidFunctionBodySimdShiftVectorType
+  InvalidFunctionBodySimdShiftCountType
+  InvalidFunctionBodySimdLoadLaneAddressType
+  InvalidFunctionBodySimdLoadLaneVectorType
+  InvalidFunctionBodySimdStoreLaneAddressType
+  InvalidFunctionBodySimdStoreLaneVectorType
+  InvalidFunctionBodySimdLoadMemoryIndex
+  InvalidFunctionBodySimdStoreMemoryIndex
+  InvalidFunctionBodySimdLoadLaneMemoryIndex
+  InvalidFunctionBodySimdStoreLaneMemoryIndex
+  InvalidFunctionBodyAtomicNotifyAddressType
+  InvalidFunctionBodyAtomicWaitAddressType
+  InvalidFunctionBodyAtomicWaitExpectedType
+  InvalidFunctionBodyAtomicRmwAddressType
+  InvalidFunctionBodyAtomicCmpxchgAddressType
+  InvalidFunctionBodyAtomicCmpxchgExpectedType
+  InvalidFunctionBodyBrOnCastInputType
+  InvalidFunctionBodyBrOnCastTargetSubtype
+  InvalidFunctionBodyBrOnCastFailInputType
+  InvalidFunctionBodyBrOnNonNullPayloadMismatch
+  InvalidFunctionBodyTableSetValueType
+  InvalidFunctionBodyGlobalSetValueType
+  InvalidNameSectionFuncIndex
+  InvalidLocalNameSectionIndex
+  InvalidLabelNameSectionIndex
+  InvalidLocalNameSectionFuncIndex
+  InvalidLabelNameSectionFuncIndex
+  InvalidFuncTypeIndex
+  FuncSecWithoutCodeSec
+  CodeSecLengthMismatchTooSmall
+  CodeSecLengthMismatchTooLarge
+  CodeSecIncludesImportedBody
+  MutableGlobalGetInConstInit
+  InvalidGlobalInitType
+  NonConstantDataOffset
+  InvalidDataOffsetType
+  InvalidDataActiveMemoryIndex
+  InvalidImportedFuncTypeIndex
+  InvalidImportedTagTypeIndex
+  InvalidImportedTagResultType
+  InvalidImportedTableRefType
+  InvalidImportedGlobalRefType
+  InvalidTableRefType
+  InvalidGlobalRefType
+  MutableGlobalGetInTableInit
+  NonConstantElemOffset
+  InvalidElementActiveTableIndex
+  InvalidElementFuncIndex
+  InvalidElementTypedExprType
+  InvalidElementTableRefTypeMismatch
+  InvalidTableInitExprType
+  InvalidMemoryLimitRange
+  InvalidTableLimitRange
+  InvalidImportedMemoryLimitRange
+  InvalidImportedTableLimitRange
+  InvalidImportedSharedMemoryWithoutMax
+  InvalidImportedSharedMemory64WithoutMax
+  SharedMemoryWithoutMax
+  SharedMemory64WithoutMax
+  InvalidTagTypeIndex
+  InvalidTagResultType
+  InvalidSubtypeSuperIndex
+  InvalidSubtypeSuperShape
+  InvalidSubtypeFinalSuper
+  InvalidSubtypeFuncVariance
+  InvalidSubtypeMutableFieldVariance
+  InvalidSubtypeSuperCycle
+  DescriptorOnFuncType
+  DescriptorCycle
+  InvalidDescriptorFieldRefType
+  InvalidDescribesForwardTypeRef
+  DataCountWithoutDataSec
+  InvalidExportFuncIndex
+  InvalidExportFuncWrongKindIndex
+  StartFuncOutOfRange
+  StartFuncWrongKindIndex
+  MissingDataCountDataDrop
+  InvalidMemoryNameSectionIndex
+  CodeSecWithoutFuncSec
+  InvalidTableNameSectionIndex
+  InvalidGlobalNameSectionIndex
+  InvalidTypeNameSectionIndex
+  InvalidFieldNameSectionIndex
+  InvalidElemNameSectionIndex
+  InvalidDataNameSectionIndex
+  InvalidExportTableIndex
+  InvalidExportGlobalIndex
+  InvalidExportMemoryIndex
+  InvalidExportTagIndex
+  InvalidTagNameSectionIndex
+  DataCountMismatchTooSmall
+  DataCountMismatchTooLarge
+  DataCountActivePassiveMismatch
+}
+
+#derive(Eq, @debug.Debug)
+pub struct ValidateInvalidAstStrategySpec {
+  id : ValidateInvalidAstStrategyId
+  stable_id : String
+  variant_id : String
+  display_name : String
+  layer : String
+  expected_family : ValidationIssueFamily
+  expected_issue_kind : ValidationIssueFamily
+  required_in_smoke : Bool
+  seed_prerequisites : Array[ValidateInvalidAstSeedPrerequisite]
+}
+
+#derive(Eq, @debug.Debug)
+pub struct ValidateInvalidAstStrategyStats {
+  strategy : ValidateInvalidAstStrategyId
+  stable_id : String
+  variant_id : String
+  expected_family : ValidationIssueFamily
+  expected_issue_kind : ValidationIssueFamily
+  attempted : Int32
+  applicable : Int32
+  mutated : Int32
+  rejected : Int32
+  rejected_expected : Int32
+  variant_attempted : Int32
+  variant_applicable : Int32
+  variant_mutated : Int32
+  variant_rejected : Int32
+  rejected_exact_issue : Int32
+}
+
+#derive(Eq, @debug.Debug)
+pub struct ValidateValidFeatureFloor {
+  key : ValidateValidFeatureKey
+  min_count : Int32
+}
+pub impl Show for ValidateValidFeatureFloor
+
+#derive(Eq, @debug.Debug)
+pub struct ValidateValidFeatureFloorFailure {
+  key : ValidateValidFeatureKey
+  min_count : Int32
+  actual_count : Int32
+}
+pub impl Show for ValidateValidFeatureFloorFailure
+
+#derive(Eq, @debug.Debug)
+pub enum ValidateValidFeatureKey {
+  Imports
+  FuncExports
+  TableExports
+  MemExports
+  GlobalExports
+  TagExports
+  Starts
+  LacksStart
+  Tables
+  Mems
+  Globals
+  Tags
+  Elems
+  Datas
+  DataCount
+  RefTypes
+  V128
+  Calls
+  CallIndirect
+  BranchHeavyControl
+  PayloadControlFlow
+  MultivalueControlFlow
+  NumericFullOps
+  BrTable
+  StandaloneUnreachable
+  LocalTee
+  TypedSelect
+  TailCalls
+  ScalarMemoryWidths
+  NonzeroMemarg
+  MemoryLimitVariants
+  TableLimitVariants
+  ConstExprVariants
+  BasicRefInstructions
+  I31ExternConversions
+  GcConstructors
+  GcAccessors
+  StringOps
+  ExceptionTryTableMatrix
+  SimdPhase1
+  SimdPhase2
+  SimdPhase3
+  Descriptors
+  Continuations
+  Waitqueues
+  Atomics
+  ArrayMemory
+  SubtypingTopology
+  RichGcFieldPlans
+  ImportExportTopology
+  ElementSegmentRange
+  DataSegmentRange
+  NameCustomSections
+  GcExceptionCombo
+  GcTailCallCombo
+  SharedMemoryAtomics
+  ImportsStartExports
+  SemanticEffects
+  ImportEventChannel
+  TrapFrontier
+  ResourceObservation
+  PoisonedDeadCode
+  InvalidAstStrategies
+  InvalidBinaryStrategies
+  WastArbitraryParity
+  SsaStraightLineLocalChain
+  SsaAlreadySsaLocal
+  SsaMultiDefSameLocal
+  SsaParamEntryRead
+  SsaLocalTeeDefUse
+  SsaTeeFreshenCandidate
+  SsaTeeMergeFeedingCandidate
+  SsaTeeChildExpression
+  SsaParamWrite
+  SsaDeadLocalSet
+  SsaDeadLocalTee
+  SsaIfJoinPhiCandidate
+  SsaLoopBackedgePhiCandidate
+  SsaBrTablePhiCandidate
+  SsaParallelCopyCandidate
+  SsaParallelCopyCycleCandidate
+  SsaDefaultLocalMerge
+  SsaOneArmDefaultMerge
+  SsaOneArmParamMerge
+  SsaBothArmLocalMerge
+  SsaLoopCarriedLocalMerge
+  SsaMixedFreshCanonicalWrites
+  SsaUnreachableLocalCarrier
+  SsaDroppedIncrementGuardShape
+  SsaDroppedIncrementReversedBoundary
+  SsaExceptionalFailClosedShape
+  SsaTypedLoopParamFailClosedShape
+  SsaNestedCfgFailClosedShape
+  SsaNestedResultIfSupportedShape
+  SsaNestedResultIfConditionWrite
+  SsaNestedResultIfConditionValueBlock
+  SsaNestedResultIfArmValueBlock
+  SsaNestedResultIfMixedArmValueBlock
+  SsaNestedResultIfScalarResult
+  SsaStructuredEarlyReturnLocal
+  SsaBlockBranchMergeCopy
+  SsaBlockBrIfMergeCopy
+  SsaStructuredParamMerge
+  SsaBranchLocalNotReadLater
+  SsaDefaultLocalReadAfterBranchyControl
+  SsaDroppedUnreachableDebrisBeforeHardUnreachable
+  SsaCanonicalBodyLocalNextRead
+  SsaImmediateBlockExitCanonicalSetBr
+  SsaEnclosingLabelCopyBeforeExit
+  SsaBranchBlockAliasCopy
+  SsaNestedEnclosingLabelCopy
+  SsaParallelBranchCarrierCopy
+  SsaTeeBranchCarrierCopy
+  SsaVoidBrTableCanonicalCopies
+  SsaBranchOperandLocalBoundary
+  SsaNestedLoopTargetBoundary
+  SsaLargeStructuredLocalMix
+}
+pub impl Show for ValidateValidFeatureKey
+
+#derive(Eq, @debug.Debug)
+pub struct ValidateValidFeatureLedgerEntry {
+  key : ValidateValidFeatureKey
+  label : String
+  actual_count : Int32
+  required_min : Int32
+  status : ValidateValidFeatureLedgerStatus
+}
+
+#derive(Eq, @debug.Debug)
+pub enum ValidateValidFeatureLedgerStatus {
+  Covered
+  MissingOptional
+  MissingRequired
+}
+pub impl Show for ValidateValidFeatureLedgerStatus
+
+#derive(Eq, @debug.Debug)
+pub struct ValidateValidFuzzStats {
+  profile : String
+  seed : UInt64
+  attempts : Int32
+  validated : Int32
+  generator_config : GenValidConfig
+  feature_stats : GenValidFeatureStats
+  feature_floors : Array[ValidateValidFeatureFloor]
+}
+pub impl Show for ValidateValidFuzzStats
+
+#derive(Eq, @debug.Debug)
+pub struct ValidateValidRunConfig {
+  profile : String
+  attempts : Int32
+  generator_config : GenValidConfig
+  feature_floors : Array[ValidateValidFeatureFloor]
+}
+
+#derive(Eq, @debug.Debug)
+pub struct ValidationDiagnostic {
+  issue : ValidationIssue
+  func_idx : @lib.FuncIdx?
+}
+pub fn ValidationDiagnostic::new(ValidationIssue, func_idx? : @lib.FuncIdx?) -> Self
+pub impl Show for ValidationDiagnostic
+
+#derive(Eq, @debug.Debug)
+pub enum ValidationIssue {
+  FeaturePolicy(String)
+  TypeSection(String)
+  ImportSection(String)
+  FunctionSection(String)
+  TableSection(String)
+  MemorySection(String)
+  TagSection(String)
+  GlobalSection(String)
+  ElementSection(String)
+  DataSection(String)
+  DataCountSection(String)
+  StartSection(String)
+  ExportSection(String)
+  CodeSection(String)
+  NameSection(String)
+  CompilerFactsSection(String)
+  FunctionBody(String)
+}
+pub impl Show for ValidationIssue
+
+#derive(Eq, @debug.Debug)
+pub enum ValidationIssueFamily {
+  FeaturePolicyFamily
+  TypeSectionFamily
+  ImportSectionFamily
+  FunctionSectionFamily
+  TableSectionFamily
+  MemorySectionFamily
+  TagSectionFamily
+  GlobalSectionFamily
+  ElementSectionFamily
+  DataSectionFamily
+  DataCountSectionFamily
+  StartSectionFamily
+  ExportSectionFamily
+  CodeSectionFamily
+  NameSectionFamily
+  CompilerFactsSectionFamily
+  FunctionBodyFamily
+}
+
+// Type aliases
+pub type TcResult = Result[TcState, String]
+
+// Traits
+pub trait DeclMatch {
+  fn matches_decl(Self, Self, Env) -> Bool
+}
+
+pub trait Match {
+  fn matches(Self, Self, Env) -> Bool
+}
+pub impl Match for @lib.AbsHeapType
+pub impl Match for @lib.CompType
+pub impl Match for @lib.DefType
+pub impl Match for @lib.ExternType
+pub impl Match for @lib.FieldType
+pub impl Match for @lib.GlobalType
+pub impl Match for @lib.HeapType
+pub impl Match for @lib.Limits
+pub impl Match for @lib.MemType
+pub impl Match for @lib.RefType
+pub impl Match for @lib.StorageType
+pub impl Match for @lib.TableType
+pub impl Match for @lib.TagType
+pub impl Match for @lib.ValType
+pub impl[T : Match] Match for Array[T]
+
+pub trait Typecheck {
+  fn typecheck(Self, TcState) -> Result[TcState, String]
+}
+pub impl Typecheck for @lib.Expr
+pub impl Typecheck for @lib.Instruction
+
+pub trait Validate {
+  fn validate(Self, Env) -> Result[Unit, String]
+}
+pub impl Validate for @lib.AbsHeapType
+pub impl Validate for @lib.BlockType
+pub impl Validate for @lib.Catch
+pub impl Validate for @lib.CompType
+pub impl Validate for @lib.Data
+pub impl Validate for @lib.DataMode
+pub impl Validate for @lib.DefType
+pub impl Validate for @lib.Elem
+pub impl Validate for @lib.ElemKind
+pub impl Validate for @lib.Export
+pub impl Validate for @lib.ExternIdx
+pub impl Validate for @lib.ExternType
+pub impl Validate for @lib.FieldType
+pub impl Validate for @lib.FuncIdx
+pub impl Validate for @lib.FuncType
+pub impl Validate for @lib.GlobalIdx
+pub impl Validate for @lib.GlobalType
+pub impl Validate for @lib.HeapType
+pub impl Validate for @lib.Import
+pub impl Validate for @lib.LabelIdx
+pub impl Validate for @lib.MemIdx
+pub impl Validate for @lib.MemType
+pub impl Validate for @lib.NumType
+pub impl Validate for @lib.RecType
+pub impl Validate for @lib.RefType
+pub impl Validate for @lib.StorageType
+pub impl Validate for @lib.SubType
+pub impl Validate for @lib.TableIdx
+pub impl Validate for @lib.TableType
+pub impl Validate for @lib.TagIdx
+pub impl Validate for @lib.TagSec
+pub impl Validate for @lib.TagType
+pub impl Validate for @lib.TypeIdx
+pub impl Validate for @lib.ValType
+pub impl Validate for @representation.AccessFacts
+pub impl Validate for @representation.AccessSiteFacts
+pub impl Validate for @representation.AliasSource
+pub impl Validate for @representation.AllocationFacts
+pub impl Validate for @representation.AllocationFieldFacts
+pub impl Validate for @representation.AllocationKind
+pub impl Validate for @representation.AllocationSiteFacts
+pub impl Validate for @representation.ArrayElementFacts
+pub impl Validate for @representation.BranchFacts
+pub impl Validate for @representation.BranchProfile
+pub impl Validate for @representation.CallProfile
+pub impl Validate for @representation.CallSiteFacts
+pub impl Validate for @representation.ClosedAliasSet
+pub impl Validate for @representation.ClosedFunctionSet
+pub impl Validate for @representation.ClosedGlobalSet
+pub impl Validate for @representation.ClosedHeapTypeSet
+pub impl Validate for @representation.ClosedMemorySet
+pub impl Validate for @representation.ClosedTableSet
+pub impl Validate for @representation.ClosedTypeViewSet
+pub impl Validate for @representation.ClosedValueSet
+pub impl Validate for @representation.CodeSite
+pub impl Validate for @representation.CompilerFactCustomSection
+pub impl Validate for @representation.EffectFacts
+pub impl Validate for @representation.EffectMask
+pub impl Validate for @representation.EscapeSinkMask
+pub impl Validate for @representation.ExpressionFact
+pub impl Validate for @representation.FactHeapType
+pub impl Validate for @representation.FactOperand
+pub impl Validate for @representation.FactValue
+pub impl Validate for @representation.FieldFacts
+pub impl Validate for @representation.FieldUsageFacts
+pub impl Validate for @representation.FloatClassMask
+pub impl Validate for @representation.FloatFacts
+pub impl Validate for @representation.FloatWidth
+pub impl Validate for @representation.FunctionBodyFacts
+pub impl Validate for @representation.FunctionBoundaryFacts
+pub impl Validate for @representation.FunctionFacts
+pub impl Validate for @representation.FunctionProfile
+pub impl Validate for @representation.FunctionResultRef
+pub impl Validate for @representation.GlobalFacts
+pub impl Validate for @representation.HeapDomain
+pub impl Validate for @representation.HintTarget
+pub impl Validate for @representation.IndexedValueFacts
+pub impl Validate for @representation.InlinePolicy
+pub impl Validate for @representation.IntConstant
+pub impl Validate for @representation.IntWidth
+pub impl Validate for @representation.IntegerFacts
+pub impl Validate for @representation.KnownBits
+pub impl Validate for @representation.KnownV128Bits
+pub impl Validate for @representation.LoopFacts
+pub impl Validate for @representation.LoopProfile
+pub impl Validate for @representation.MutationFacts
+pub impl Validate for @representation.MutationPhase
+pub impl Validate for @representation.NullabilityFacts
+pub impl Validate for @representation.NumericOperationFacts
+pub impl Validate for @representation.NumericOperationSiteFacts
+pub impl Validate for @representation.OptimizationFactsSec
+pub impl Validate for @representation.OptimizationGoal
+pub impl Validate for @representation.OptimizationHint
+pub impl Validate for @representation.ParameterFacts
+pub impl Validate for @representation.ParameterRef
+pub impl Validate for @representation.ParameterUseMask
+pub impl Validate for @representation.ProducerInfo
+pub impl Validate for @representation.ReferenceFacts
+pub impl Validate for @representation.RelationKind
+pub impl Validate for @representation.ResultFacts
+pub impl Validate for @representation.ResultIdentityFacts
+pub impl Validate for @representation.ScopedRelationFacts
+pub impl Validate for @representation.SignatureFacts
+pub impl Validate for @representation.SignedRange
+pub impl Validate for @representation.SourceProvenance
+pub impl Validate for @representation.TableEntryFacts
+pub impl Validate for @representation.TableFacts
+pub impl Validate for @representation.TemperatureHint
+pub impl Validate for @representation.TypeFacts
+pub impl Validate for @representation.TypePopulation
+pub impl Validate for @representation.TypeView
+pub impl Validate for @representation.UnsignedRange
+pub impl Validate for @representation.V128Bits
+pub impl Validate for @representation.ValueFacts
+pub impl Validate for @representation.ValueRef
+pub impl Validate for @representation.ValueSite
+pub impl Validate for @representation.VectorFacts
+pub impl Validate for @representation.VectorLaneShape
+pub impl Validate for @representation.WorldFacts
+pub impl Validate for @representation.WorldMode
+pub impl Validate for @representation.WriteFacts
+pub impl[T : Validate] Validate for Array[T]
+
+pub trait ValidateMax {
+  fn validate_max(Self, Env, UInt64) -> Result[Unit, String]
+}
+pub impl ValidateMax for @lib.Limits

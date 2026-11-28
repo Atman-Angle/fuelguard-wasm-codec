@@ -1,0 +1,13 @@
+import {
+  "moonbitlang/core/bench",
+  "moonbitlang/core/debug",
+  "moonbitlang/core/hashmap",
+  "Atman-Angle/fuelguard-wasm-codec/bitset",
+  "Atman-Angle/fuelguard-wasm-codec/binary",
+  "Atman-Angle/fuelguard-wasm-codec/lib",
+  "Atman-Angle/fuelguard-wasm-codec/representation",
+  "Atman-Angle/fuelguard-wasm-codec/validate_proof",
+  "moonbitlang/core/quickcheck/splitmix",
+}
+
+proof_enabled = true

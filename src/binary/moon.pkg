@@ -1,7 +1,7 @@
 import {
   "moonbitlang/core/debug",
-  "Atman-Angle/fuelguard-wasm-codec/lib",
-  "Atman-Angle/fuelguard-wasm-codec/representation",
+  "Atman-Angle/fuelguard-codec/lib",
+  "Atman-Angle/fuelguard-codec/representation",
   "moonbitlang/core/buffer",
   "moonbitlang/core/encoding/utf8",
   "moonbitlang/core/hashmap",
@@ -11,6 +11,6 @@ import {
 }
 
 import {
-  "Atman-Angle/fuelguard-wasm-codec/binary_fuzz",
-  "Atman-Angle/fuelguard-wasm-codec/validate",
+  "Atman-Angle/fuelguard-codec/binary_fuzz",
+  "Atman-Angle/fuelguard-codec/validate",
 } for "wbtest"

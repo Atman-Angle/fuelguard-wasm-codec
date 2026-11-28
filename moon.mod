@@ -1,4 +1,4 @@
-name = "Atman-Angle/fuelguard-wasm-codec"
+name = "Atman-Angle/fuelguard-codec"
 
 version = "0.1.1"
 

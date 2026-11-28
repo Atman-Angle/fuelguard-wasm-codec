@@ -1,5 +1,5 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "Atman-Angle/fuelguard-wasm-codec/binary_fuzz"
+package "Atman-Angle/fuelguard-codec/binary_fuzz"
 
 import {
   "moonbitlang/core/debug",

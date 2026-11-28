@@ -2,11 +2,11 @@ import {
   "moonbitlang/core/bench",
   "moonbitlang/core/debug",
   "moonbitlang/core/hashmap",
-  "Atman-Angle/fuelguard-wasm-codec/bitset",
-  "Atman-Angle/fuelguard-wasm-codec/binary",
-  "Atman-Angle/fuelguard-wasm-codec/lib",
-  "Atman-Angle/fuelguard-wasm-codec/representation",
-  "Atman-Angle/fuelguard-wasm-codec/validate_proof",
+  "Atman-Angle/fuelguard-codec/bitset",
+  "Atman-Angle/fuelguard-codec/binary",
+  "Atman-Angle/fuelguard-codec/lib",
+  "Atman-Angle/fuelguard-codec/representation",
+  "Atman-Angle/fuelguard-codec/validate_proof",
   "moonbitlang/core/quickcheck/splitmix",
 }
 

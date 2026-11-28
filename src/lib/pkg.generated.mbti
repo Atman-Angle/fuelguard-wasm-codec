@@ -1,8 +1,8 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "Atman-Angle/fuelguard-wasm-codec/lib"
+package "Atman-Angle/fuelguard-codec/lib"
 
 import {
-  "Atman-Angle/fuelguard-wasm-codec/representation",
+  "Atman-Angle/fuelguard-codec/representation",
   "moonbitlang/core/debug",
   "moonbitlang/core/quickcheck",
   "moonbitlang/core/quickcheck/splitmix",

@@ -1,5 +1,5 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "Atman-Angle/fuelguard-wasm-codec/bitset"
+package "Atman-Angle/fuelguard-codec/bitset"
 
 import {
   "moonbitlang/core/debug",

@@ -1,5 +1,5 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "Atman-Angle/fuelguard-wasm-codec/validate_proof"
+package "Atman-Angle/fuelguard-codec/validate_proof"
 
 // Values
 pub fn bounded_index(Int32, Int32) -> Int32?

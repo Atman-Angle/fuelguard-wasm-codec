@@ -1,5 +1,5 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "Atman-Angle/fuelguard-wasm-codec/representation"
+package "Atman-Angle/fuelguard-codec/representation"
 
 import {
   "moonbitlang/core/debug",

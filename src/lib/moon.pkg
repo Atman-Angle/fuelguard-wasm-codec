@@ -4,5 +4,5 @@ import {
   "moonbitlang/core/env",
   "moonbitlang/core/quickcheck",
   "moonbitlang/core/quickcheck/splitmix",
-  "Atman-Angle/fuelguard-wasm-codec/representation",
+  "Atman-Angle/fuelguard-codec/representation",
 }

@@ -1,3 +1,16 @@
+# FuelGuard WebAssembly codec
+
+This package is a compatibility subset of `jtenner/starshine@0.3.0` used by
+FuelGuard. It retains the upstream package's source notices and license files,
+and applies the MoonBit 1.0 RC compatibility patches documented in the
+FuelGuard repository. It is not a general replacement for the full Starshine
+module.
+
+The package contains the binary, lib, representation, validation, bitset, and
+filesystem packages required by FuelGuard. Other upstream packages and test
+fixtures are omitted. Version 0.1.1 supports `ArrayView[String]` results from
+`moonbitlang/x@0.5.5` in the filesystem package.
+
 # Starshine MoonBit library tutorial
 
 Starshine is a library for WebAssembly modules.

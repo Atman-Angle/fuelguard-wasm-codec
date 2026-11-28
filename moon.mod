@@ -1,20 +1,20 @@
 name = "Atman-Angle/fuelguard-wasm-codec"
 
-version = "0.1.0"
+version = "0.1.1"
 
 import {
-  "moonbitlang/x@0.5.1",
+  "moonbitlang/x@0.5.5",
 }
 
 readme = "README.md"
 
-repository = "https://github.com/Atman-Angle/moonwasm-fuelguard/tree/main/_vendor/fuelguard-wasm-codec"
+repository = "https://github.com/Atman-Angle/fuelguard-wasm-codec"
 
 license = "Apache-2.0"
 
 keywords = [ "webassembly", "wasm", "optimizer", "wat" ]
 
-description = "WebAssembly parsing, validation, encoding, and optimization toolkit"
+description = "FuelGuard's MoonBit 1.0 RC compatible WebAssembly codec subset"
 
 warnings = "-deprecated"
 

@@ -74,6 +74,7 @@ fn fs_list_files_recursive_into(
   let entries = @xfs.read_dir(root) catch {
     e => return Err("read_dir failed for \{root}: \{fs_error_message(e)}")
   }
+  let entries = entries.to_owned()
   fs_sort_strings(entries)
   for entry in entries {
     if entry == "." || entry == ".." {
